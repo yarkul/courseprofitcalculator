@@ -27,7 +27,6 @@
     <div class="wrap header-inner">
       <a class="logo" href="/it/">📈 CourseProfitCalc</a>
       <nav class="site-nav"><a href="/it/" class="active">Calcolatore</a><a href="/it/comparison/">Confronto</a><a href="/it/teachable/">Teachable</a><a href="/it/thinkific/">Thinkific</a><a href="/it/kajabi/">Kajabi</a></nav>
-      <select class="lang-switch" aria-label="Language" onchange="location.href=this.value"><option value="/">English</option><option value="/ru/">Русский</option><option value="/pl/">Polski</option><option value="/uk/">Українська</option><option value="/cs/">Čeština</option><option value="/es/">Español</option><option value="/it/" selected>Italiano</option><option value="/de/">Deutsch</option></select>
     </div>
   </header>
   <main class="wrap">
@@ -39,12 +38,12 @@
 <section class="card calc" id="calculator">
   <div class="calc-grid">
     <div class="field">
-      <label for="audience">Dimensione del pubblico</label>
+      <label for="audience">👥 Dimensione del pubblico</label>
       <input type="number" id="audience" min="0" step="100" value="5000" inputmode="numeric">
       <small>Lista email + follower coinvolti sui social media.</small>
     </div>
     <div class="field">
-      <label for="conversion">Tasso di conversione</label>
+      <label for="conversion">🎯 Tasso di conversione</label>
       <select id="conversion">
         <option value="0.5">0,5% — pubblico freddo</option>
         <option value="1">1% — inizio tipico</option>
@@ -55,12 +54,12 @@
       <small>Quota del pubblico che acquisterà entro un anno.</small>
     </div>
     <div class="field">
-      <label for="price">Prezzo del corso, $</label>
+      <label for="price">🏷️ Prezzo del corso, $</label>
       <input type="number" id="price" min="0" step="1" value="199" inputmode="numeric">
       <small>Prezzo una tantum del corso in USD.</small>
     </div>
     <div class="field">
-      <label>Fatturazione della piattaforma</label>
+      <label>📅 Fatturazione della piattaforma</label>
       <div class="toggle" role="radiogroup">
         <label><input type="radio" name="billing" value="annualPerMonth" checked> Fatturazione annuale</label>
         <label><input type="radio" name="billing" value="monthly"> Fatturazione mensile</label>
@@ -73,17 +72,17 @@
 </section>
 
 <section class="prose">
-  <h2>Come funziona il calcolo</h2>
+  <h2>⚙️ Come funziona il calcolo</h2>
   <p>Assumiamo che il pubblico converta nell'arco di 12 mesi: acquirenti annui = pubblico × conversione, distribuiti uniformemente per mese. Per ogni piattaforma scegliamo automaticamente il piano più economico adatto ai tuoi numeri (Teachable e Thinkific limitano gli studenti; Kajabi limita i contatti marketing — tutta la tua lista). Profitto netto = ricavi − commissione della piattaforma − elaborazione pagamenti (≈2,9% + 0,30 $ a vendita) − costo del piano. Prezzi verificati sulle pagine ufficiali a luglio 2026.</p>
 </section>
 
 <section class="prose">
-  <h2>Domande frequenti</h2>
+  <h2>💬 Domande frequenti</h2>
   <details class="faq-item"><summary>Qual è un tasso di conversione realistico per un corso online?</summary><p>Per una lista email calda è tipico l'1–3% annuo. I creator esperti con un brand forte raggiungono il 5% o più; un pubblico freddo dai social spesso converte sotto l'1%. Nel dubbio, calcola con l'1% e considera tutto il resto come extra.</p></details><details class="faq-item"><summary>Qual è la piattaforma più economica per iniziare?</summary><p>Sulla carta il piano Starter di Teachable è il più economico (29 $/mese con fatturazione annuale), ma trattiene il 7,5% da ogni vendita. Thinkific Basic (36 $/mese) ha lo 0% di commissioni, quindi di solito vince già con poche vendite al mese. Inserisci i tuoi numeri nel calcolatore qui sopra — il vincitore dipende dal volume.</p></details><details class="faq-item"><summary>Perché Kajabi sembra costoso nei risultati?</summary><p>Kajabi parte da 143 $/mese (fatturazione annuale) e i limiti dei piani contano i contatti marketing — tutta la tua lista email, non solo gli acquirenti. In cambio include email marketing, funnel e sito web, che possono sostituire altri strumenti da 100–200 $/mese. Il calcolatore confronta solo i costi delle piattaforme — tienine conto.</p></details><details class="faq-item"><summary>Le commissioni del calcolatore sono aggiornate?</summary><p>Prezzi e commissioni sono stati presi dalle pagine ufficiali di Teachable, Thinkific e Kajabi a luglio 2026. Le piattaforme cambiano i listini di tanto in tanto — verifica sempre sulla pagina ufficiale prima di abbonarti.</p></details>
 </section>
 
 <section class="prose">
-  <h2>Perché a decidere la piattaforma è il profitto netto, non i ricavi</h2>
+  <h2>💡 Perché a decidere la piattaforma è il profitto netto, non i ricavi</h2>
   <p>La maggior parte dei confronti tra piattaforme si ferma al prezzo di listino. Ma i tuoi guadagni reali dipendono da tre elementi: il costo mensile del piano, la commissione propria della piattaforma (0–7,5%) e l'elaborazione dei pagamenti (≈2,9% + 0,30 $). Con volumi bassi vince un piano economico con commissione alta; con volumi maggiori lo supera un piano più costoso con commissione zero. Quel punto di incrocio è diverso per ogni prezzo e pubblico — ed è esattamente ciò che questo calcolatore trova per te.</p>
 </section>
 
@@ -98,7 +97,7 @@
       <p class="disclosure">Divulgazione affiliati: alcuni link su questo sito sono link di affiliazione. Se ti registri tramite essi, potremmo ricevere una commissione senza alcun costo aggiuntivo per te. È così che manteniamo il calcolatore gratuito. Non influisce sui risultati: prezzi e commissioni provengono dalle pagine prezzi ufficiali delle piattaforme.</p>
       <p class="disclosure">Questo strumento fornisce stime a scopo esclusivamente educativo. I risultati reali dipendono dal tuo pubblico, dal marketing e dal prodotto. Non costituisce consulenza finanziaria.</p>
       <p class="footer-links"><a href="/it/privacy/">Informativa sulla privacy</a> · <a href="/it/terms/">Termini di servizio</a></p>
-      <p class="footer-langs"><a href="/" hreflang="en">English</a> · <a href="/ru/" hreflang="ru">Русский</a> · <a href="/pl/" hreflang="pl">Polski</a> · <a href="/uk/" hreflang="uk">Українська</a> · <a href="/cs/" hreflang="cs">Čeština</a> · <a href="/es/" hreflang="es">Español</a> · <a href="/it/" hreflang="it">Italiano</a> · <a href="/de/" hreflang="de">Deutsch</a></p>
+      <p class="footer-langs"><a href="/" hreflang="en">English</a> <a href="/ru/" hreflang="ru">Русский</a> <a href="/pl/" hreflang="pl">Polski</a> <a href="/uk/" hreflang="uk">Українська</a> <a href="/cs/" hreflang="cs">Čeština</a> <a href="/es/" hreflang="es">Español</a> <a href="/it/" hreflang="it">Italiano</a> <a href="/de/" hreflang="de">Deutsch</a></p>
       <p class="copyright">© 2026 CourseProfitCalc</p>
     </div>
   </footer>

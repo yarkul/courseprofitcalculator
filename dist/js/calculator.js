@@ -86,7 +86,7 @@
         ? T.breakEven.replace('{n}', String(r.breakEven))
         : T.breakEvenNone;
       h += '<tr' + (isBest ? ' class="winner"' : '') + '>' +
-        '<td class="platform-cell"><strong>' + esc(r.platform.name) + '</strong>' +
+        '<td class="platform-cell"><span class="avatar av-' + r.platform.id + '" aria-hidden="true">' + esc(r.platform.name[0]) + '</span><strong>' + esc(r.platform.name) + '</strong>' +
         (isBest ? '<span class="badge">' + esc(T.bestChoice) + '</span>' : '') +
         (r.overLimit ? '<span class="badge warn">' + esc(T.overLimit) + '</span>' : '') +
         '<div class="plan-name">' + esc(T.plan) + ': ' + esc(r.plan.name) + '</div>' +

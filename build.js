@@ -71,15 +71,8 @@ function hreflangBlock(out) {
   return s;
 }
 
-function langSwitcher(lang, out) {
-  const opts = LANGS.map((l) =>
-    `<option value="${urlPath(l, out)}"${l === lang ? ' selected' : ''}>${esc(dicts[l].langName)}</option>`
-  ).join('');
-  return `<select class="lang-switch" aria-label="Language" onchange="location.href=this.value">${opts}</select>`;
-}
-
 function footerLangLinks(out) {
-  return LANGS.map((l) => `<a href="${urlPath(l, out)}" hreflang="${l}">${esc(dicts[l].langName)}</a>`).join(' · ');
+  return LANGS.map((l) => `<a href="${urlPath(l, out)}" hreflang="${l}">${esc(dicts[l].langName)}</a>`).join(' ');
 }
 
 function navHtml(t, lang, activeOut) {
@@ -95,6 +88,10 @@ function navHtml(t, lang, activeOut) {
     .join('');
 }
 
+function avatar(pid, name, large) {
+  return `<span class="avatar av-${pid}${large ? ' av-lg' : ''}" aria-hidden="true">${esc(name[0])}</span>`;
+}
+
 function affLink(pid, label, cls) {
   return `<a href="${esc(affiliates[pid])}" target="_blank" rel="sponsored nofollow noopener" class="${cls}">${esc(label)}</a>`;
 }
@@ -107,7 +104,7 @@ function planRangeLabel(p) {
 function comparisonTable(t) {
   const ps = platformsData.platforms;
   const c = t.comparison.table;
-  const head = `<tr><th>${esc(c.feature)}</th>` + ps.map((p) => `<th>${esc(p.name)}</th>`).join('') + '</tr>';
+  const head = `<tr><th>${esc(c.feature)}</th>` + ps.map((p) => `<th>${avatar(p.id, p.name)} ${esc(p.name)}</th>`).join('') + '</tr>';
   const rows = [];
   rows.push(`<tr><td>${esc(c.priceFrom)}</td>` + ps.map((p) => `<td>${planRangeLabel(p)} ${esc(c.priceAnnualNote)}</td>`).join('') + '</tr>');
   rows.push(`<tr><td>${esc(c.transactionFee)}</td>` + ps.map((p) => {
@@ -125,7 +122,7 @@ function comparisonTable(t) {
 
 function comparisonSummaries(t) {
   return platformsData.platforms
-    .map((p) => `<section class="cmp-summary"><h2>${esc(p.name)}</h2><p>${esc(t.comparison.summary[p.id])}</p><p>${affLink(p.id, t.common.ctaVisit.replace('{name}', p.name), 'btn')}</p></section>`)
+    .map((p) => `<section class="cmp-summary card"><h2>${avatar(p.id, p.name)} ${esc(p.name)}</h2><p>${esc(t.comparison.summary[p.id])}</p><p>${affLink(p.id, t.common.ctaVisit.replace('{name}', p.name), 'btn')}</p></section>`)
     .join('\n');
 }
 
@@ -222,7 +219,6 @@ for (const lang of LANGS) {
       baseUrl: BASE_URL,
       canonical: BASE_URL + url,
       hreflang: hreflangBlock(out),
-      langSwitcher: langSwitcher(lang, out),
       footerLangs: footerLangLinks(out),
       nav: navHtml(t, lang, out),
       homeUrl: urlPath(lang, ''),
@@ -252,6 +248,7 @@ for (const lang of LANGS) {
       body = render(templates['review.html'], Object.assign({}, base, {
         rv,
         platformName: p.name,
+        avatarHtml: avatar(p.id, p.name, true),
         pricingTable: reviewPricingTable(t, p),
         prosHtml: listHtml(rv.pros),
         consHtml: listHtml(rv.cons),
