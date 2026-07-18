@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{metaTitle}}</title>
+  <meta name="description" content="{{metaDesc}}">
+  <link rel="canonical" href="{{canonical}}">
+{{hreflang}}
+  <meta property="og:title" content="{{metaTitle}}">
+  <meta property="og:description" content="{{metaDesc}}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{canonical}}">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%88%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="{{homeUrl}}">📈 {{t.common.siteName}}</a>
+      <nav class="site-nav">{{nav}}</nav>
+      {{langSwitcher}}
+    </div>
+  </header>
+  <main class="wrap">
+{{content}}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclosure">{{t.common.footer.affiliateDisclosure}}</p>
+      <p class="disclosure">{{t.common.footer.notAdvice}}</p>
+      <p class="footer-links"><a href="{{privacyUrl}}">{{t.common.footer.privacy}}</a> · <a href="{{termsUrl}}">{{t.common.footer.terms}}</a></p>
+      <p class="footer-langs">{{footerLangs}}</p>
+      <p class="copyright">© {{year}} {{t.common.siteName}}</p>
+    </div>
+  </footer>
+</body>
+</html>

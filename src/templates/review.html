@@ -1,0 +1,28 @@
+<h1>{{rv.h1}}</h1>
+<p class="intro">{{rv.intro}}</p>
+
+<h2>{{t.review.whoTitle}}</h2>
+<p>{{rv.who}}</p>
+
+<h2>{{t.review.pricingTitle}}</h2>
+{{pricingTable}}
+
+<div class="pros-cons">
+  <div>
+    <h2>{{t.review.prosTitle}}</h2>
+    {{prosHtml}}
+  </div>
+  <div>
+    <h2>{{t.review.consTitle}}</h2>
+    {{consHtml}}
+  </div>
+</div>
+
+<h2>{{t.review.verdictTitle}}</h2>
+<p>{{rv.verdict}}</p>
+<p class="center">{{cta}}</p>
+<p class="center"><a href="{{homeUrl}}#calculator">{{t.review.backToCalc}}</a></p>
+
+<h2>{{t.review.faqTitle}}</h2>
+{{faqHtml}}
+{{jsonld}}

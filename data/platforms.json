@@ -1,0 +1,123 @@
+{
+  "currency": "USD",
+  "pricesCheckedOn": "2026-07-18",
+  "platforms": [
+    {
+      "id": "teachable",
+      "name": "Teachable",
+      "url": "https://teachable.com",
+      "freeTrial": true,
+      "trialNote": "free plan available",
+      "fitBy": "students12mo",
+      "plans": [
+        {
+          "id": "starter",
+          "name": "Starter",
+          "monthly": 39,
+          "annualPerMonth": 29,
+          "transactionFeePct": 7.5,
+          "limits": { "students": 100, "products": 5 }
+        },
+        {
+          "id": "builder",
+          "name": "Builder",
+          "monthly": 89,
+          "annualPerMonth": 69,
+          "transactionFeePct": 0,
+          "limits": { "students": 1000, "products": 10 }
+        },
+        {
+          "id": "growth",
+          "name": "Growth",
+          "monthly": 189,
+          "annualPerMonth": 139,
+          "transactionFeePct": 0,
+          "limits": { "students": 5000, "products": 50 }
+        }
+      ],
+      "processing": { "pct": 2.9, "fixed": 0.3 },
+      "notes": {
+        "limitsNote": "Student caps are removed after $10k/year in sales on the platform.",
+        "processingNote": "US cards 2.9% + $0.30; international cards 3.9% + $0.30."
+      }
+    },
+    {
+      "id": "thinkific",
+      "name": "Thinkific",
+      "url": "https://www.thinkific.com",
+      "freeTrial": true,
+      "trialNote": "free trial available",
+      "fitBy": "students12mo",
+      "plans": [
+        {
+          "id": "basic",
+          "name": "Basic",
+          "monthly": 49,
+          "annualPerMonth": 36,
+          "transactionFeePct": 0,
+          "limits": { "students": 10000, "products": null }
+        },
+        {
+          "id": "start",
+          "name": "Start",
+          "monthly": 99,
+          "annualPerMonth": 74,
+          "transactionFeePct": 0,
+          "limits": { "students": 10000, "products": null }
+        },
+        {
+          "id": "grow",
+          "name": "Grow",
+          "monthly": 199,
+          "annualPerMonth": 149,
+          "transactionFeePct": 0,
+          "limits": { "students": 10000, "products": null }
+        }
+      ],
+      "processing": { "pct": 2.9, "fixed": 0.3 },
+      "notes": {
+        "limitsNote": "Up to 10,000 current students on all paid plans; unlimited published courses.",
+        "processingNote": "Thinkific Payments: 2.9% + $0.30 per transaction."
+      }
+    },
+    {
+      "id": "kajabi",
+      "name": "Kajabi",
+      "url": "https://kajabi.com",
+      "freeTrial": true,
+      "trialNote": "14-day free trial",
+      "fitBy": "contacts",
+      "plans": [
+        {
+          "id": "basic",
+          "name": "Basic",
+          "monthly": 179,
+          "annualPerMonth": 143,
+          "transactionFeePct": 0,
+          "limits": { "contacts": 2500, "products": 5 }
+        },
+        {
+          "id": "growth",
+          "name": "Growth",
+          "monthly": 249,
+          "annualPerMonth": 199,
+          "transactionFeePct": 0,
+          "limits": { "contacts": 25000, "products": 50 }
+        },
+        {
+          "id": "pro",
+          "name": "Pro",
+          "monthly": 499,
+          "annualPerMonth": 399,
+          "transactionFeePct": 0,
+          "limits": { "contacts": 100000, "products": null }
+        }
+      ],
+      "processing": { "pct": 2.9, "fixed": 0.3 },
+      "notes": {
+        "limitsNote": "Plan limits are based on marketing contacts (your email list), not just buyers.",
+        "processingNote": "Kajabi Payments: 2.9% + $0.30 (Basic), 2.8% (Growth), 2.7% (Pro). Third-party processors add 0.5–2% depending on plan."
+      }
+    }
+  ]
+}

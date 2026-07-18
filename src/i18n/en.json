@@ -1,0 +1,269 @@
+{
+  "langName": "English",
+  "common": {
+    "siteName": "CourseProfitCalc",
+    "nav": { "calculator": "Calculator", "comparison": "Comparison" },
+    "ctaVisit": "Try {name} free",
+    "billingAnnual": "Annual billing",
+    "billingMonthly": "Monthly billing",
+    "footer": {
+      "affiliateDisclosure": "Affiliate disclosure: some links on this site are affiliate links. If you sign up through them, we may earn a commission at no extra cost to you. This is how we keep the calculator free. It does not affect our numbers: prices and fees are taken from the platforms' official pricing pages.",
+      "notAdvice": "This tool provides estimates for educational purposes only. Actual results depend on your audience, marketing and product. Not financial advice.",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    }
+  },
+  "home": {
+    "metaTitle": "Online Course Profit Calculator — Teachable vs Thinkific vs Kajabi (2026)",
+    "metaDesc": "Free calculator: enter your audience size, conversion rate and course price to see your real net profit on Teachable, Thinkific and Kajabi — after platform fees, transaction fees and plan costs.",
+    "h1": "Online Course Profit Calculator",
+    "intro": "How much will your online course actually earn — after platform fees? Enter your numbers and compare your real net profit on Teachable, Thinkific and Kajabi side by side. All prices come from the official pricing pages.",
+    "form": {
+      "audience": "Audience size",
+      "audienceHint": "Email list + engaged social media followers you can reach.",
+      "conversion": "Conversion rate",
+      "conversionHint": "Share of your audience that buys within a year.",
+      "conversionOptions": {
+        "c05": "0.5% — cold audience",
+        "c1": "1% — typical start",
+        "c2": "2% — average",
+        "c3": "3% — engaged audience",
+        "c5": "5% — strong brand"
+      },
+      "price": "Course price, $",
+      "priceHint": "One-time price of your course in USD.",
+      "billing": "Platform billing",
+      "billingHint": "Annual billing is 20–25% cheaper on all three platforms."
+    },
+    "results": {
+      "platform": "Platform",
+      "plan": "Plan",
+      "salesMo": "Sales / mo",
+      "grossMo": "Revenue / mo",
+      "feesMo": "Fees / mo",
+      "planCostMo": "Plan / mo",
+      "netMo": "Net profit / mo",
+      "netYear": "Net profit / yr",
+      "bestChoice": "Best",
+      "overLimit": "Over plan limits",
+      "breakEven": "Break-even: {n} sales/mo",
+      "breakEvenNone": "Doesn't break even at this price",
+      "chartTitle": "Cumulative net profit over 12 months",
+      "chartMonth": "Month"
+    },
+    "how": {
+      "title": "How the calculation works",
+      "body": "We assume your audience converts over 12 months: yearly buyers = audience × conversion rate, spread evenly per month. For each platform we automatically pick the cheapest plan that fits your numbers (Teachable and Thinkific limit students, Kajabi limits marketing contacts — your whole list). Net profit = revenue − platform transaction fee − payment processing (≈2.9% + $0.30 per sale) − plan cost. Prices checked on the official pricing pages in July 2026."
+    },
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "What is a realistic conversion rate for an online course?",
+        "a": "For a warm email list, 1–3% per year is typical. Experienced creators with a strong brand reach 5% or more; a cold social audience often converts below 1%. When in doubt, calculate with 1% and treat anything above as upside."
+      },
+      {
+        "q": "Which platform is cheapest for a beginner?",
+        "a": "On paper Teachable's Starter plan is the cheapest ($29/mo billed annually), but it takes a 7.5% transaction fee on every sale. Thinkific Basic ($36/mo) has 0% transaction fees, so it usually wins once you sell more than a few courses a month. Use the calculator above with your own numbers — the winner depends on your volume."
+      },
+      {
+        "q": "Why does Kajabi look expensive in the results?",
+        "a": "Kajabi starts at $143/mo (billed annually) and its plan limits count marketing contacts — your entire email list, not just buyers. In exchange it bundles email marketing, funnels and websites, which can replace $100–200/mo of other tools. The calculator only compares platform costs, so factor that in."
+      },
+      {
+        "q": "Are the fees in this calculator up to date?",
+        "a": "Prices and fees were taken from the official Teachable, Thinkific and Kajabi pricing pages in July 2026. Platforms change pricing occasionally — always confirm on the official page before subscribing."
+      }
+    ],
+    "seoBlock": {
+      "title": "Why net profit, not revenue, decides your platform",
+      "body": "Most course platform comparisons stop at the sticker price. But your real earnings depend on three moving parts: the monthly plan cost, the platform's own transaction fee (0–7.5%), and payment processing (≈2.9% + $0.30). At low volume, a cheap plan with a high transaction fee wins; at higher volume, a pricier plan with 0% fees overtakes it. That crossover point is different for every price and audience — which is exactly what this calculator finds for you."
+    }
+  },
+  "comparison": {
+    "metaTitle": "Teachable vs Thinkific vs Kajabi: Fees & Pricing Comparison (2026)",
+    "metaDesc": "Side-by-side comparison of Teachable, Thinkific and Kajabi in 2026: plan prices, transaction fees, payment processing, student limits and who each platform is best for.",
+    "h1": "Teachable vs Thinkific vs Kajabi (2026)",
+    "intro": "The three most popular online course platforms, compared on what actually affects your profit: plan prices, transaction fees and limits. Data from official pricing pages, July 2026.",
+    "table": {
+      "feature": "",
+      "priceFrom": "Price range (per month)",
+      "priceAnnualNote": "billed annually",
+      "transactionFee": "Platform transaction fee",
+      "processingFee": "Payment processing",
+      "limits": "Key limits",
+      "freeTrial": "Free trial / free plan",
+      "bestFor": "Best for"
+    },
+    "bestFor": {
+      "teachable": "Beginners who want the lowest entry price and a simple course builder.",
+      "thinkific": "Creators focused on maximum margin — 0% transaction fees on every plan.",
+      "kajabi": "Established creators who want courses, email marketing and funnels in one tool."
+    },
+    "summary": {
+      "teachable": "Teachable has the lowest entry price of the three ($29/mo billed annually), but the Starter plan charges a 7.5% transaction fee on every sale. The fee drops to 0% on Builder ($69/mo) and Growth ($139/mo). The builder is beginner-friendly and payments (including buyer-side VAT handling) are done for you. Watch the student caps: 100 active students on Starter, 1,000 on Builder — though caps are lifted after $10k/year in sales.",
+      "thinkific": "Thinkific charges 0% transaction fees on all paid plans — you only pay the plan and card processing. Basic at $36/mo (billed annually) includes unlimited published courses and up to 10,000 students, which is the most generous allowance in this comparison. Higher plans mainly add communities, bandwidth and marketing features rather than lifting core limits, so most creators can stay on Basic for a long time.",
+      "kajabi": "Kajabi is the all-in-one option: courses, email marketing, funnels, website and communities in one subscription, with 0% transaction fees. It is priced accordingly — from $143/mo billed annually — and plan limits count marketing contacts (your entire email list): 2,500 on Basic, 25,000 on Growth. If Kajabi replaces a separate email tool and funnel builder, the math can work in its favor despite the sticker price."
+    },
+    "calcCta": "Calculate your profit on all three →"
+  },
+  "review": {
+    "whoTitle": "Who is it for?",
+    "pricingTitle": "Pricing and fees",
+    "prosTitle": "Pros",
+    "consTitle": "Cons",
+    "verdictTitle": "Verdict",
+    "faqTitle": "FAQ",
+    "backToCalc": "← Calculate your profit on this platform",
+    "table": {
+      "plan": "Plan",
+      "monthly": "Monthly",
+      "annual": "Annually (per mo)",
+      "transactionFee": "Transaction fee"
+    }
+  },
+  "platformNotes": {
+    "teachable": {
+      "limits": "Starter: 100 active students, 5 products; Builder: 1,000; Growth: 5,000. Caps are removed after $10k/year in sales.",
+      "processing": "US cards 2.9% + $0.30; international cards 3.9% + $0.30."
+    },
+    "thinkific": {
+      "limits": "Up to 10,000 current students on all paid plans; unlimited published courses.",
+      "processing": "Thinkific Payments: 2.9% + $0.30 per transaction."
+    },
+    "kajabi": {
+      "limits": "Limits count marketing contacts (your email list): 2,500 Basic, 25,000 Growth, 100,000 Pro.",
+      "processing": "Kajabi Payments: 2.9% + $0.30 (Basic), 2.8% (Growth), 2.7% (Pro). Third-party processors add 0.5–2% depending on plan."
+    }
+  },
+  "reviews": {
+    "teachable": {
+      "metaTitle": "Teachable Review 2026: Pricing, Fees and Real Costs",
+      "metaDesc": "Teachable review for 2026: actual plan prices, the 7.5% Starter transaction fee, student limits, pros and cons — and when Teachable is the right choice for your course.",
+      "h1": "Teachable Review (2026)",
+      "intro": "Teachable is one of the best-known online course platforms, used by creators from first-time teachers to seven-figure businesses. Its pitch is simplicity: a clean course builder, hosted checkout and taxes handled for you. The catch to understand before you sign up is how its transaction fees work on the cheapest plan.",
+      "who": "Teachable fits creators who want the lowest possible starting price and don't want to touch payment or tax setup. If you are validating your first course and expect modest early sales, the $29/mo Starter plan is the cheapest way in among the big three — as long as you understand the 7.5% cut on each sale and plan to upgrade once volume grows.",
+      "pros": [
+        "Lowest entry price of the big three: Starter at $29/mo billed annually",
+        "Very beginner-friendly course builder and checkout",
+        "Handles EU VAT and US sales tax for you",
+        "Transaction fee drops to 0% on Builder and Growth plans",
+        "Student caps are removed once you pass $10k/year in sales"
+      ],
+      "cons": [
+        "7.5% transaction fee on the Starter plan eats into every sale",
+        "Starter allows only 100 active students and 5 products",
+        "Payouts and processing options are less flexible than self-hosted checkout",
+        "Design customization is limited without custom code"
+      ],
+      "verdict": "Teachable is the right entry point if budget is the constraint and you value simplicity over control. Run your numbers though: with the 7.5% Starter fee, Thinkific Basic often overtakes Teachable in net profit at surprisingly low sales volumes. Use the calculator on our homepage to find your own crossover point before choosing a plan.",
+      "faq": [
+        {
+          "q": "Does Teachable really take 7.5% of every sale?",
+          "a": "Only on the Starter plan. On Builder ($69/mo billed annually) and Growth ($139/mo) the platform transaction fee is 0% — you still pay card processing of about 2.9% + $0.30 like everywhere else."
+        },
+        {
+          "q": "What happens when I hit the 100-student limit on Starter?",
+          "a": "You'll need to upgrade to Builder for up to 1,000 students. Note that Teachable removes student caps entirely once your sales on the platform exceed $10k/year."
+        },
+        {
+          "q": "Is there a free Teachable plan?",
+          "a": "Teachable has offered a limited free tier for building and testing; paid plans are required for serious selling. Check the official pricing page for the current free option."
+        }
+      ]
+    },
+    "thinkific": {
+      "metaTitle": "Thinkific Review 2026: 0% Transaction Fees Explained",
+      "metaDesc": "Thinkific review for 2026: real plan prices, why 0% transaction fees matter, the 10,000-student allowance, pros and cons — and when Thinkific beats Teachable and Kajabi.",
+      "h1": "Thinkific Review (2026)",
+      "intro": "Thinkific's headline feature is easy to state: 0% platform transaction fees on every paid plan. You pay your subscription and standard card processing — the platform takes no cut of your sales. Combined with unlimited published courses and a 10,000-student allowance on the entry plan, it is the margin-maximizer of the big three.",
+      "who": "Thinkific fits creators who plan to sell consistently and want to keep the largest share of each sale. If you expect more than a handful of sales per month, the absence of a platform fee compounds fast. It is also the most generous entry plan for catalog builders: unlimited published courses from day one.",
+      "pros": [
+        "0% platform transaction fees on all paid plans",
+        "Unlimited published courses even on Basic ($36/mo billed annually)",
+        "Up to 10,000 current students on every paid plan",
+        "Solid quizzes, certificates and community features",
+        "Instant access to your revenue — no payout holds"
+      ],
+      "cons": [
+        "Entry price slightly higher than Teachable's Starter",
+        "Email marketing is basic — most creators still need a separate tool",
+        "Video bandwidth is capped per plan (100 GB/mo on Basic)",
+        "Advanced features like memberships sit on higher plans"
+      ],
+      "verdict": "For pure course-selling economics, Thinkific is the strongest default choice in 2026: predictable costs, no platform cut, and limits most creators won't hit for years. It wins our calculator comparison across a wide range of scenarios. Pair it with a dedicated email tool and you have a lean, high-margin stack.",
+      "faq": [
+        {
+          "q": "Does Thinkific really charge no transaction fees?",
+          "a": "Yes — on all paid plans the platform fee is 0%. You still pay payment processing (about 2.9% + $0.30 per transaction via Thinkific Payments), which every platform charges in some form."
+        },
+        {
+          "q": "What does the 10,000-student limit mean?",
+          "a": "All paid plans allow up to 10,000 current students. For most creators that is effectively unlimited — at a 2% conversion rate you would need an audience of 500,000 to hit it in a year."
+        },
+        {
+          "q": "Is Thinkific good for memberships and communities?",
+          "a": "Basic includes one community; the Grow plan ($149/mo billed annually) allows three. If community is the core of your product, compare with Kajabi, which bundles more marketing tooling around it."
+        }
+      ]
+    },
+    "kajabi": {
+      "metaTitle": "Kajabi Review 2026: Is the All-in-One Price Worth It?",
+      "metaDesc": "Kajabi review for 2026: real plan prices from $143/mo, how contact-based limits work, what the all-in-one bundle replaces, pros and cons — and when Kajabi is worth the premium.",
+      "h1": "Kajabi Review (2026)",
+      "intro": "Kajabi is the premium all-in-one: courses, email marketing, sales funnels, website, podcast hosting and communities under one subscription, with 0% transaction fees. The price reflects it — plans start at $143/mo billed annually — and its limits work differently: they count marketing contacts, meaning your entire email list, not just paying students.",
+      "who": "Kajabi fits established creators with an existing audience and revenue, who currently pay for a separate email platform, funnel builder and website host. If Kajabi replaces $100–200/mo of other subscriptions, its sticker price becomes much more reasonable — and running everything in one place has real operational value.",
+      "pros": [
+        "True all-in-one: courses, email, funnels, website, communities",
+        "0% platform transaction fees on all plans",
+        "Strong marketing automation compared to course-first platforms",
+        "Polished templates and checkout with good conversion defaults",
+        "Slightly lower processing on higher plans (2.8% Growth, 2.7% Pro)"
+      ],
+      "cons": [
+        "Expensive entry: $143/mo billed annually, $179 monthly",
+        "Limits count marketing contacts — a 3,000-person list already exceeds Basic",
+        "Overkill if you only need to host and sell one course",
+        "Steeper learning curve than Teachable or Thinkific"
+      ],
+      "verdict": "Judged purely as a course platform, Kajabi loses the price comparison — that's visible in our calculator. Judged as a replacement for your whole marketing stack, it can win. The decision hinges on one question: how much are you currently paying for email, funnels and hosting separately? If the answer is 'over $100/mo', Kajabi deserves a serious trial.",
+      "faq": [
+        {
+          "q": "Why do Kajabi limits count contacts instead of students?",
+          "a": "Because Kajabi is also your email marketing platform. Every subscriber on your list is a 'contact': Basic allows 2,500, Growth 25,000, Pro 100,000. Size your plan by your email list, not by expected buyers."
+        },
+        {
+          "q": "Does Kajabi charge transaction fees?",
+          "a": "Kajabi takes no revenue share on any plan. Processing via Kajabi Payments is about 2.9% + $0.30 on Basic, dropping to 2.8% on Growth and 2.7% on Pro. Using a third-party processor adds 0.5–2% depending on plan."
+        },
+        {
+          "q": "Is there a cheaper way to try Kajabi?",
+          "a": "Kajabi offers a 14-day free trial, and has been rolling out a lower-priced Starter tier in some regions. Check the official pricing page — and calculate whether replacing your other tools changes the math."
+        }
+      ]
+    }
+  },
+  "privacy": {
+    "metaTitle": "Privacy Policy — CourseProfitCalc",
+    "h1": "Privacy Policy",
+    "body": [
+      "This website is a free, browser-based calculator. All calculations run locally in your browser: the numbers you enter (audience size, conversion rate, course price) are never sent to our servers, stored, or shared.",
+      "We do not require registration and we do not collect names, email addresses or any other personal information.",
+      "Our hosting provider may collect standard technical logs (IP address, browser type, pages visited) for security and operational purposes, as virtually all websites do.",
+      "This site contains affiliate links to third-party platforms (Teachable, Thinkific, Kajabi). If you click such a link, the destination site may set cookies to attribute your visit. Their privacy policies govern any data they collect.",
+      "If we ever introduce analytics, we will use privacy-respecting, cookieless tools and update this policy accordingly.",
+      "Questions about this policy? Contact us via the details on this site."
+    ]
+  },
+  "terms": {
+    "metaTitle": "Terms of Service — CourseProfitCalc",
+    "h1": "Terms of Service",
+    "body": [
+      "By using this website you agree to these terms.",
+      "The calculator and all content on this site are provided free of charge, 'as is', for informational and educational purposes only. They do not constitute financial, legal or business advice.",
+      "Estimates produced by the calculator are simplified models based on publicly listed prices and fees of third-party platforms at the time of checking. Actual prices, fees, limits and your actual results may differ. Always verify current terms on the official website of each platform before purchasing.",
+      "We are not affiliated with, endorsed by, or sponsored by Teachable, Thinkific or Kajabi. All trademarks belong to their respective owners.",
+      "Some links on this site are affiliate links: we may earn a commission if you sign up through them, at no additional cost to you.",
+      "We accept no liability for decisions made based on the information or estimates provided by this site."
+    ]
+  }
+}

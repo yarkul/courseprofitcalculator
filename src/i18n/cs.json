@@ -1,0 +1,269 @@
+{
+  "langName": "Čeština",
+  "common": {
+    "siteName": "CourseProfitCalc",
+    "nav": { "calculator": "Kalkulačka", "comparison": "Srovnání" },
+    "ctaVisit": "Vyzkoušet {name} zdarma",
+    "billingAnnual": "Roční platba",
+    "billingMonthly": "Měsíční platba",
+    "footer": {
+      "affiliateDisclosure": "Prohlášení: některé odkazy na tomto webu jsou affiliate odkazy. Pokud se přes ně zaregistrujete, můžeme získat provizi — vás to nestojí nic navíc. Díky tomu zůstává kalkulačka zdarma. Na výsledky to nemá vliv: ceny a poplatky pocházejí z oficiálních ceníků platforem.",
+      "notAdvice": "Nástroj poskytuje odhady pouze pro vzdělávací účely. Skutečné výsledky závisí na vašem publiku, marketingu a produktu. Nejedná se o finanční poradenství.",
+      "privacy": "Zásady ochrany soukromí",
+      "terms": "Podmínky použití"
+    }
+  },
+  "home": {
+    "metaTitle": "Kalkulačka zisku z online kurzu — Teachable vs Thinkific vs Kajabi (2026)",
+    "metaDesc": "Bezplatná kalkulačka: zadejte velikost publika, konverzní poměr a cenu kurzu a zjistěte skutečný čistý zisk na Teachable, Thinkific a Kajabi — po poplatcích platformy, transakčních poplatcích a ceně tarifu.",
+    "h1": "Kalkulačka zisku z online kurzu",
+    "intro": "Kolik váš online kurz skutečně vydělá — po všech poplatcích platformy? Zadejte svá čísla a porovnejte čistý zisk na Teachable, Thinkific a Kajabi vedle sebe. Všechny ceny pocházejí z oficiálních ceníků.",
+    "form": {
+      "audience": "Velikost publika",
+      "audienceHint": "E-mailový seznam + zapojení sledující na sociálních sítích.",
+      "conversion": "Konverzní poměr",
+      "conversionHint": "Podíl publika, který kurz koupí během roku.",
+      "conversionOptions": {
+        "c05": "0,5 % — studené publikum",
+        "c1": "1 % — typický start",
+        "c2": "2 % — průměr",
+        "c3": "3 % — zapojené publikum",
+        "c5": "5 % — silná osobní značka"
+      },
+      "price": "Cena kurzu, $",
+      "priceHint": "Jednorázová cena kurzu v USD.",
+      "billing": "Platba platformě",
+      "billingHint": "Roční platba je na všech třech platformách o 20–25 % levnější."
+    },
+    "results": {
+      "platform": "Platforma",
+      "plan": "Tarif",
+      "salesMo": "Prodejů / měs.",
+      "grossMo": "Tržby / měs.",
+      "feesMo": "Poplatky / měs.",
+      "planCostMo": "Tarif / měs.",
+      "netMo": "Čistý zisk / měs.",
+      "netYear": "Čistý zisk / rok",
+      "bestChoice": "Nejlepší",
+      "overLimit": "Překročeny limity",
+      "breakEven": "Bod zvratu: {n} prodejů/měs.",
+      "breakEvenNone": "Při této ceně se nevyplatí",
+      "chartTitle": "Kumulovaný čistý zisk za 12 měsíců",
+      "chartMonth": "Měsíc"
+    },
+    "how": {
+      "title": "Jak výpočet funguje",
+      "body": "Předpokládáme, že publikum konvertuje během 12 měsíců: kupující za rok = publikum × konverze, rovnoměrně rozložené po měsících. Pro každou platformu automaticky vybíráme nejlevnější tarif, do kterého se vejdete (Teachable a Thinkific omezují počet studentů, Kajabi marketingové kontakty — celý váš seznam). Čistý zisk = tržby − provize platformy − zpracování plateb (≈2,9 % + 0,30 $ za prodej) − cena tarifu. Ceny ověřeny v oficiálních cenících v červenci 2026."
+    },
+    "faqTitle": "Časté dotazy",
+    "faq": [
+      {
+        "q": "Jaký konverzní poměr je u online kurzu realistický?",
+        "a": "U vřelého e-mailového seznamu je typických 1–3 % ročně. Zkušení tvůrci se silnou značkou dosahují 5 % i více; studené publikum ze sociálních sítí často konvertuje pod 1 %. V pochybnostech počítejte s 1 % a vše navíc berte jako bonus."
+      },
+      {
+        "q": "Která platforma je nejlevnější pro začátečníka?",
+        "a": "Na papíře je nejlevnější tarif Starter od Teachable (29 $/měs. při roční platbě), ale strhává 7,5 % z každého prodeje. Thinkific Basic (36 $/měs.) má 0% provizi, takže obvykle vítězí už při několika prodejích měsíčně. Dosaďte svá čísla do kalkulačky výše — vítěz závisí na objemu."
+      },
+      {
+        "q": "Proč Kajabi ve výsledcích vypadá draze?",
+        "a": "Kajabi začíná na 143 $/měs. (při roční platbě) a limity tarifů počítají marketingové kontakty — celý váš e-mailový seznam, ne jen kupující. Výměnou obsahuje e-mail marketing, prodejní trychtýře a web, což může nahradit jiné nástroje za 100–200 $/měs. Kalkulačka srovnává jen náklady platforem — počítejte s tím."
+      },
+      {
+        "q": "Jsou poplatky v kalkulačce aktuální?",
+        "a": "Ceny a poplatky byly převzaty z oficiálních ceníků Teachable, Thinkific a Kajabi v červenci 2026. Platformy ceníky občas mění — před předplacením si je vždy ověřte na oficiální stránce."
+      }
+    ],
+    "seoBlock": {
+      "title": "Proč o platformě rozhoduje čistý zisk, ne tržby",
+      "body": "Většina srovnání platforem končí u ceny tarifu. Skutečný výdělek ale závisí na třech pohyblivých částech: měsíční ceně tarifu, vlastní provizi platformy (0–7,5 %) a zpracování plateb (≈2,9 % + 0,30 $). Při malém objemu vítězí levný tarif s vysokou provizí; při větším ho předběhne dražší tarif s nulovou provizí. Tento bod zlomu je jiný pro každou cenu a publikum — a přesně ten pro vás tato kalkulačka najde."
+    }
+  },
+  "comparison": {
+    "metaTitle": "Teachable vs Thinkific vs Kajabi: srovnání cen a poplatků (2026)",
+    "metaDesc": "Srovnání Teachable, Thinkific a Kajabi v roce 2026: ceny tarifů, transakční poplatky, zpracování plateb, limity studentů a pro koho se každá platforma hodí.",
+    "h1": "Teachable vs Thinkific vs Kajabi (2026)",
+    "intro": "Tři nejpopulárnější platformy pro online kurzy ve srovnání podle toho, co skutečně ovlivňuje zisk: cen tarifů, provizí a limitů. Data z oficiálních ceníků, červenec 2026.",
+    "table": {
+      "feature": "",
+      "priceFrom": "Cenové rozpětí (měsíčně)",
+      "priceAnnualNote": "při roční platbě",
+      "transactionFee": "Provize platformy",
+      "processingFee": "Zpracování plateb",
+      "limits": "Klíčové limity",
+      "freeTrial": "Zkušební verze / tarif zdarma",
+      "bestFor": "Pro koho"
+    },
+    "bestFor": {
+      "teachable": "Začátečníci, kterým záleží na nejnižší vstupní ceně a jednoduchém editoru.",
+      "thinkific": "Tvůrci zaměření na maximální marži — 0% provize na všech tarifech.",
+      "kajabi": "Zavedení tvůrci, kteří chtějí kurzy, e-mail marketing a trychtýře v jednom nástroji."
+    },
+    "summary": {
+      "teachable": "Teachable má nejnižší vstupní cenu z trojice (29 $/měs. při roční platbě), ale tarif Starter strhává 7,5 % z každého prodeje. Na tarifech Builder (69 $/měs.) a Growth (139 $/měs.) klesá provize na 0 %. Editor je přívětivý k začátečníkům a platby (včetně DPH na straně kupujícího) řeší platforma za vás. Hlídejte limity studentů: 100 aktivních na Starteru, 1 000 na Builderu — limity ovšem mizí po 10 tis. $ prodejů ročně.",
+      "thinkific": "Thinkific nestrhává provizi z prodejů na žádném placeném tarifu — platíte jen tarif a zpracování karet. Basic za 36 $/měs. (při roční platbě) zahrnuje neomezený počet publikovaných kurzů a až 10 000 studentů — nejštědřejší podmínky v tomto srovnání. Vyšší tarify přidávají hlavně komunity, video přenosy a marketingové funkce, takže na Basicu lze zůstat dlouho.",
+      "kajabi": "Kajabi je volba „vše v jednom“: kurzy, e-mail marketing, trychtýře, web a komunity v jednom předplatném, s 0% provizí. Cena tomu odpovídá — od 143 $/měs. při roční platbě — a limity tarifů počítají marketingové kontakty (celý e-mailový seznam): 2 500 na Basic, 25 000 na Growth. Pokud Kajabi nahradí samostatný e-mailový nástroj a tvůrce trychtýřů, může matematika vyjít v jeho prospěch i přes cenu."
+    },
+    "calcCta": "Spočítat svůj zisk na všech třech →"
+  },
+  "review": {
+    "whoTitle": "Pro koho?",
+    "pricingTitle": "Ceny a poplatky",
+    "prosTitle": "Výhody",
+    "consTitle": "Nevýhody",
+    "verdictTitle": "Verdikt",
+    "faqTitle": "FAQ",
+    "backToCalc": "← Spočítat svůj zisk na této platformě",
+    "table": {
+      "plan": "Tarif",
+      "monthly": "Měsíčně",
+      "annual": "Ročně (na měsíc)",
+      "transactionFee": "Provize"
+    }
+  },
+  "platformNotes": {
+    "teachable": {
+      "limits": "Starter: 100 aktivních studentů, 5 produktů; Builder: 1 000; Growth: 5 000. Limity mizí po 10 tis. $ prodejů ročně.",
+      "processing": "Karty USA: 2,9 % + 0,30 $; mezinárodní: 3,9 % + 0,30 $."
+    },
+    "thinkific": {
+      "limits": "Až 10 000 aktuálních studentů na všech placených tarifech; publikované kurzy bez omezení.",
+      "processing": "Thinkific Payments: 2,9 % + 0,30 $ za transakci."
+    },
+    "kajabi": {
+      "limits": "Limity počítají marketingové kontakty (váš e-mailový seznam): 2 500 Basic, 25 000 Growth, 100 000 Pro.",
+      "processing": "Kajabi Payments: 2,9 % + 0,30 $ (Basic), 2,8 % (Growth), 2,7 % (Pro). Externí brána přidává 0,5–2 % podle tarifu."
+    }
+  },
+  "reviews": {
+    "teachable": {
+      "metaTitle": "Recenze Teachable 2026: ceny, provize a skutečné náklady",
+      "metaDesc": "Recenze Teachable pro rok 2026: aktuální ceny tarifů, provize 7,5 % na Starteru, limity studentů, výhody a nevýhody — a kdy je Teachable správná volba pro váš kurz.",
+      "h1": "Recenze Teachable (2026)",
+      "intro": "Teachable je jedna z nejznámějších platforem pro online kurzy — používají ji začínající lektoři i firmy se sedmicifernými tržbami. Její silou je jednoduchost: přehledný editor kurzů, hotová pokladna a daně, které platforma řeší za vás. Než se zaregistrujete, pochopte ale, jak funguje provize na nejlevnějším tarifu.",
+      "who": "Teachable sedí tvůrcům, kteří chtějí nejnižší možnou vstupní cenu a nechtějí se dotýkat nastavení plateb a daní. Pokud ověřujete svůj první kurz a čekáte skromné počáteční prodeje, Starter za 29 $/měs. je nejlevnější vstup mezi velkou trojkou — pokud rozumíte srážce 7,5 % z každého prodeje a s růstem plánujete upgrade.",
+      "pros": [
+        "Nejnižší vstupní cena z velké trojky: Starter za 29 $/měs. při roční platbě",
+        "Editor kurzů a pokladna velmi přívětivé k začátečníkům",
+        "Řeší za vás unijní DPH i americké prodejní daně",
+        "Na tarifech Builder a Growth klesá provize na 0 %",
+        "Limity studentů mizí po překročení 10 tis. $ prodejů ročně"
+      ],
+      "cons": [
+        "Provize 7,5 % na Starteru ukrajuje z každého prodeje",
+        "Starter povoluje jen 100 aktivních studentů a 5 produktů",
+        "Výplaty a možnosti plateb méně flexibilní než vlastní pokladna",
+        "Přizpůsobení vzhledu je bez vlastního kódu omezené"
+      ],
+      "verdict": "Teachable je správný vstupní bod, pokud vás omezuje rozpočet a ceníte si jednoduchost víc než kontrolu. Spočítejte si to ale: kvůli provizi 7,5 % na Starteru předběhne Thinkific Basic Teachable v čistém zisku už při překvapivě malých objemech prodejů. Najděte svůj bod zlomu v kalkulačce na hlavní stránce, než si vyberete tarif.",
+      "faq": [
+        {
+          "q": "Bere si Teachable opravdu 7,5 % z každého prodeje?",
+          "a": "Jen na tarifu Starter. Na Builderu (69 $/měs. při roční platbě) a Growth (139 $/měs.) je provize platformy 0 % — zůstává jen zpracování karet cca 2,9 % + 0,30 $, jako všude."
+        },
+        {
+          "q": "Co se stane, když narazím na limit 100 studentů na Starteru?",
+          "a": "Bude potřeba přejít na Builder (až 1 000 studentů). Teachable navíc limity studentů zcela ruší, jakmile prodeje na platformě překročí 10 tis. $ ročně."
+        },
+        {
+          "q": "Má Teachable tarif zdarma?",
+          "a": "Teachable nabízel omezený bezplatný tarif pro sestavení a otestování kurzu; pro seriózní prodej je potřeba placený. Aktuální podmínky ověřte v oficiálním ceníku."
+        }
+      ]
+    },
+    "thinkific": {
+      "metaTitle": "Recenze Thinkific 2026: co znamená provize 0 %",
+      "metaDesc": "Recenze Thinkific pro rok 2026: skutečné ceny tarifů, proč záleží na 0% provizi, limit 10 000 studentů, výhody a nevýhody — a kdy Thinkific poráží Teachable a Kajabi.",
+      "h1": "Recenze Thinkific (2026)",
+      "intro": "Hlavní přednost Thinkific lze shrnout jednou větou: 0% provize platformy na každém placeném tarifu. Platíte předplatné a standardní zpracování karet — platforma si z prodejů nebere nic. V kombinaci s neomezeným počtem kurzů a limitem 10 000 studentů už na vstupním tarifu je to maximalizátor marže velké trojky.",
+      "who": "Thinkific sedí tvůrcům, kteří plánují prodávat pravidelně a chtějí si nechat co největší část každého prodeje. Pokud čekáte víc než pár prodejů měsíčně, absence provize se rychle sčítá. Je to také nejštědřejší vstupní tarif pro budovatele katalogu: neomezené publikované kurzy od prvního dne.",
+      "pros": [
+        "0% provize platformy na všech placených tarifech",
+        "Neomezené publikované kurzy i na Basicu (36 $/měs. při roční platbě)",
+        "Až 10 000 aktuálních studentů na každém placeném tarifu",
+        "Solidní kvízy, certifikáty a komunitní funkce",
+        "Okamžitý přístup k tržbám — bez zadržování výplat"
+      ],
+      "cons": [
+        "Vstupní cena o něco vyšší než Starter od Teachable",
+        "E-mail marketing je základní — většina potřebuje samostatný nástroj",
+        "Video přenosy jsou omezené podle tarifu (100 GB/měs. na Basicu)",
+        "Pokročilé funkce jako členství až na vyšších tarifech"
+      ],
+      "verdict": "Z pohledu čisté ekonomiky prodeje kurzů je Thinkific nejsilnější výchozí volbou roku 2026: předvídatelné náklady, nulová provize a limity, na které většina tvůrců léta nenarazí. V naší kalkulačce vítězí v širokém spektru scénářů. Přidejte samostatný e-mailový nástroj a máte úspornou sestavu s vysokou marží.",
+      "faq": [
+        {
+          "q": "Opravdu si Thinkific nebere žádné provize?",
+          "a": "Ano — na všech placených tarifech je provize platformy 0 %. Zůstává zpracování plateb (cca 2,9 % + 0,30 $ za transakci přes Thinkific Payments), které v nějaké formě účtuje každá platforma."
+        },
+        {
+          "q": "Co znamená limit 10 000 studentů?",
+          "a": "Všechny placené tarify umožňují až 10 000 aktuálních studentů. Pro většinu tvůrců je to prakticky bez limitu — při konverzi 2 % byste potřebovali publikum 500 000 lidí, abyste ho vyčerpali za rok."
+        },
+        {
+          "q": "Hodí se Thinkific pro členství a komunity?",
+          "a": "Basic zahrnuje jednu komunitu; tarif Grow (149 $/měs. při roční platbě) tři. Pokud je komunita jádrem vašeho produktu, porovnejte s Kajabi, které kolem ní nabízí víc marketingových nástrojů."
+        }
+      ]
+    },
+    "kajabi": {
+      "metaTitle": "Recenze Kajabi 2026: vyplatí se cena „vše v jednom“?",
+      "metaDesc": "Recenze Kajabi pro rok 2026: skutečné ceny od 143 $/měs., jak fungují limity kontaktů, co nahrazuje balík vše v jednom, výhody a nevýhody — a kdy Kajabi stojí za příplatek.",
+      "h1": "Recenze Kajabi (2026)",
+      "intro": "Kajabi je prémiové „vše v jednom“: kurzy, e-mail marketing, prodejní trychtýře, web, podcasty a komunity v jednom předplatném, s 0% provizí. Cena tomu odpovídá — tarify začínají na 143 $/měs. při roční platbě — a limity fungují jinak: počítají marketingové kontakty, tedy celý váš e-mailový seznam, ne jen platící studenty.",
+      "who": "Kajabi sedí zavedeným tvůrcům s existujícím publikem a tržbami, kteří dnes platí za samostatnou e-mailovou platformu, tvůrce trychtýřů a hosting webu. Pokud Kajabi nahradí jiná předplatná za 100–200 $/měs., jeho cenovka vypadá mnohem rozumněji — a provozování všeho na jednom místě má reálnou provozní hodnotu.",
+      "pros": [
+        "Skutečné „vše v jednom“: kurzy, e-mail, trychtýře, web, komunity",
+        "0% provize platformy na všech tarifech",
+        "Silná marketingová automatizace oproti čistě kurzovým platformám",
+        "Vyladěné šablony a pokladna s dobrou konverzí od začátku",
+        "Mírně levnější zpracování na vyšších tarifech (2,8 % Growth, 2,7 % Pro)"
+      ],
+      "cons": [
+        "Drahý vstup: 143 $/měs. při roční platbě, 179 $ měsíčně",
+        "Limity počítají kontakty — seznam 3 000 adres se už do Basicu nevejde",
+        "Zbytečně velké, pokud chcete jen hostovat a prodávat jeden kurz",
+        "Strmější křivka učení než u Teachable či Thinkific"
+      ],
+      "verdict": "Posuzováno čistě jako platforma pro kurzy, Kajabi cenové srovnání prohrává — je to vidět v naší kalkulačce. Posuzováno jako náhrada celého marketingového stacku, může vyhrát. Rozhodnutí se točí kolem jediné otázky: kolik dnes platíte zvlášť za e-maily, trychtýře a hosting? Pokud přes 100 $/měs., Kajabi si zaslouží pořádnou zkušební verzi.",
+      "faq": [
+        {
+          "q": "Proč limity Kajabi počítají kontakty, a ne studenty?",
+          "a": "Protože Kajabi je zároveň vaše e-mailová marketingová platforma. Každý odběratel v seznamu je „kontakt“: Basic povoluje 2 500, Growth 25 000, Pro 100 000. Tarif volte podle velikosti e-mailového seznamu, ne podle očekávaných kupujících."
+        },
+        {
+          "q": "Účtuje si Kajabi provize z prodejů?",
+          "a": "Kajabi si nebere podíl z tržeb na žádném tarifu. Zpracování přes Kajabi Payments je cca 2,9 % + 0,30 $ na Basicu, 2,8 % na Growth a 2,7 % na Pro. Externí platební brána přidává 0,5–2 % podle tarifu."
+        },
+        {
+          "q": "Dá se Kajabi vyzkoušet levněji?",
+          "a": "Kajabi nabízí 14denní zkušební verzi zdarma a v některých regionech zavádí levnější tarif Starter. Zkontrolujte oficiální ceník — a spočítejte, zda náhrada ostatních nástrojů změní výslednou matematiku."
+        }
+      ]
+    }
+  },
+  "privacy": {
+    "metaTitle": "Zásady ochrany soukromí — CourseProfitCalc",
+    "h1": "Zásady ochrany soukromí",
+    "body": [
+      "Tento web je bezplatná kalkulačka běžící v prohlížeči. Všechny výpočty probíhají lokálně: čísla, která zadáte (velikost publika, konverze, cena kurzu), se nikam neodesílají, neukládají ani nesdílejí.",
+      "Nevyžadujeme registraci a nesbíráme jména, e-mailové adresy ani jiné osobní údaje.",
+      "Poskytovatel hostingu může vést standardní technické logy (IP adresa, typ prohlížeče, navštívené stránky) z bezpečnostních důvodů — jako prakticky každý web.",
+      "Web obsahuje affiliate odkazy na platformy třetích stran (Teachable, Thinkific, Kajabi). Po kliknutí může cílový web nastavit cookies pro atribuci návštěvy. Sběr dat se tam řídí jejich zásadami ochrany soukromí.",
+      "Pokud někdy přidáme analytiku, použijeme nástroje bez cookies respektující soukromí a tyto zásady aktualizujeme.",
+      "Dotazy k zásadám? Kontaktujte nás přes údaje na webu."
+    ]
+  },
+  "terms": {
+    "metaTitle": "Podmínky použití — CourseProfitCalc",
+    "h1": "Podmínky použití",
+    "body": [
+      "Používáním tohoto webu souhlasíte s těmito podmínkami.",
+      "Kalkulačka a veškerý obsah webu jsou poskytovány zdarma, „tak jak jsou“, výhradně pro informační a vzdělávací účely. Nejedná se o finanční, právní ani obchodní poradenství.",
+      "Odhady kalkulačky jsou zjednodušené modely založené na veřejně uvedených cenách a poplatcích platforem třetích stran v době ověření. Skutečné ceny, poplatky, limity i vaše výsledky se mohou lišit. Před nákupem si vždy ověřte aktuální podmínky na oficiálním webu platformy.",
+      "Nejsme spojeni s Teachable, Thinkific ani Kajabi a nejsme jimi sponzorováni. Všechny ochranné známky patří jejich vlastníkům.",
+      "Některé odkazy na webu jsou affiliate odkazy: pokud se přes ně zaregistrujete, můžeme získat provizi bez dodatečných nákladů na vaší straně.",
+      "Neneseme odpovědnost za rozhodnutí učiněná na základě informací nebo odhadů z tohoto webu."
+    ]
+  }
+}

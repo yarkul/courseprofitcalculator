@@ -1,0 +1,269 @@
+{
+  "langName": "Polski",
+  "common": {
+    "siteName": "CourseProfitCalc",
+    "nav": { "calculator": "Kalkulator", "comparison": "Porównanie" },
+    "ctaVisit": "Wypróbuj {name} za darmo",
+    "billingAnnual": "Rozliczenie roczne",
+    "billingMonthly": "Rozliczenie miesięczne",
+    "footer": {
+      "affiliateDisclosure": "Ujawnienie: niektóre linki na tej stronie są linkami afiliacyjnymi. Jeśli zarejestrujesz się przez nie, możemy otrzymać prowizję — bez żadnych dodatkowych kosztów dla Ciebie. Dzięki temu kalkulator pozostaje darmowy. Nie wpływa to na wyniki: ceny i opłaty pochodzą z oficjalnych cenników platform.",
+      "notAdvice": "Narzędzie dostarcza szacunków wyłącznie w celach edukacyjnych. Rzeczywiste wyniki zależą od Twojej publiczności, marketingu i produktu. To nie jest porada finansowa.",
+      "privacy": "Polityka prywatności",
+      "terms": "Regulamin"
+    }
+  },
+  "home": {
+    "metaTitle": "Kalkulator zysku z kursu online — Teachable vs Thinkific vs Kajabi (2026)",
+    "metaDesc": "Darmowy kalkulator: podaj wielkość publiczności, konwersję i cenę kursu, aby zobaczyć realny zysk netto na Teachable, Thinkific i Kajabi — po opłatach platformy, prowizjach transakcyjnych i kosztach planu.",
+    "h1": "Kalkulator zysku z kursu online",
+    "intro": "Ile naprawdę zarobi Twój kurs online — po wszystkich opłatach platformy? Wpisz swoje liczby i porównaj zysk netto na Teachable, Thinkific i Kajabi obok siebie. Wszystkie ceny pochodzą z oficjalnych cenników.",
+    "form": {
+      "audience": "Wielkość publiczności",
+      "audienceHint": "Lista e-mail + zaangażowani obserwujący w mediach społecznościowych.",
+      "conversion": "Współczynnik konwersji",
+      "conversionHint": "Odsetek publiczności, który kupi kurs w ciągu roku.",
+      "conversionOptions": {
+        "c05": "0,5% — zimna publiczność",
+        "c1": "1% — typowy start",
+        "c2": "2% — średnia",
+        "c3": "3% — zaangażowana publiczność",
+        "c5": "5% — silna marka osobista"
+      },
+      "price": "Cena kursu, $",
+      "priceHint": "Jednorazowa cena kursu w USD.",
+      "billing": "Rozliczenie platformy",
+      "billingHint": "Rozliczenie roczne jest o 20–25% tańsze na wszystkich trzech platformach."
+    },
+    "results": {
+      "platform": "Platforma",
+      "plan": "Plan",
+      "salesMo": "Sprzedaże / mies.",
+      "grossMo": "Przychód / mies.",
+      "feesMo": "Opłaty / mies.",
+      "planCostMo": "Plan / mies.",
+      "netMo": "Zysk netto / mies.",
+      "netYear": "Zysk netto / rok",
+      "bestChoice": "Najlepszy",
+      "overLimit": "Przekroczone limity",
+      "breakEven": "Próg rentowności: {n} sprzedaży/mies.",
+      "breakEvenNone": "Przy tej cenie się nie zwraca",
+      "chartTitle": "Skumulowany zysk netto w ciągu 12 miesięcy",
+      "chartMonth": "Miesiąc"
+    },
+    "how": {
+      "title": "Jak działa obliczenie",
+      "body": "Zakładamy, że publiczność konwertuje w ciągu 12 miesięcy: kupujący rocznie = publiczność × konwersja, rozłożone równomiernie na miesiące. Dla każdej platformy automatycznie dobieramy najtańszy plan, w którym się mieścisz (Teachable i Thinkific ograniczają liczbę kursantów, Kajabi — kontakty marketingowe, czyli całą Twoją listę). Zysk netto = przychód − prowizja platformy − obsługa płatności (≈2,9% + 0,30 $ od sprzedaży) − koszt planu. Ceny sprawdzone w oficjalnych cennikach w lipcu 2026."
+    },
+    "faqTitle": "Częste pytania",
+    "faq": [
+      {
+        "q": "Jaka konwersja jest realistyczna dla kursu online?",
+        "a": "Dla ciepłej listy e-mail typowe jest 1–3% rocznie. Doświadczeni twórcy z silną marką osiągają 5% i więcej; zimna publiczność z mediów społecznościowych często konwertuje poniżej 1%. W razie wątpliwości licz od 1%, a wszystko powyżej traktuj jako bonus."
+      },
+      {
+        "q": "Która platforma jest najtańsza dla początkujących?",
+        "a": "Na papierze najtańszy jest plan Starter w Teachable (29 $/mies. przy rozliczeniu rocznym), ale pobiera on 7,5% prowizji od każdej sprzedaży. Thinkific Basic (36 $/mies.) ma 0% prowizji, więc zwykle wygrywa już przy kilku sprzedażach miesięcznie. Podstaw własne liczby w kalkulatorze powyżej — zwycięzca zależy od wolumenu."
+      },
+      {
+        "q": "Dlaczego Kajabi wygląda na drogie w wynikach?",
+        "a": "Kajabi zaczyna się od 143 $/mies. (przy rozliczeniu rocznym), a limity planów liczą kontakty marketingowe — całą Twoją listę e-mail, nie tylko kupujących. W zamian zawiera e-mail marketing, lejki sprzedażowe i stronę www, co może zastąpić inne narzędzia za 100–200 $/mies. Kalkulator porównuje tylko koszty platform — weź to pod uwagę."
+      },
+      {
+        "q": "Czy opłaty w kalkulatorze są aktualne?",
+        "a": "Ceny i opłaty pochodzą z oficjalnych cenników Teachable, Thinkific i Kajabi z lipca 2026. Platformy czasem zmieniają cenniki — przed subskrypcją zawsze potwierdź na oficjalnej stronie."
+      }
+    ],
+    "seoBlock": {
+      "title": "Dlaczego o wyborze platformy decyduje zysk netto, a nie przychód",
+      "body": "Większość porównań platform kursowych kończy się na cenie z cennika. Ale Twoje realne zarobki zależą od trzech elementów: miesięcznego kosztu planu, własnej prowizji platformy (0–7,5%) i obsługi płatności (≈2,9% + 0,30 $). Przy małym wolumenie wygrywa tani plan z wysoką prowizją; przy większym — droższy plan z zerową prowizją go wyprzedza. Ten punkt przecięcia jest inny dla każdej ceny i publiczności — i właśnie jego szuka ten kalkulator."
+    }
+  },
+  "comparison": {
+    "metaTitle": "Teachable vs Thinkific vs Kajabi: porównanie cen i opłat (2026)",
+    "metaDesc": "Porównanie Teachable, Thinkific i Kajabi w 2026: ceny planów, prowizje transakcyjne, obsługa płatności, limity kursantów i dla kogo jest każda platforma.",
+    "h1": "Teachable vs Thinkific vs Kajabi (2026)",
+    "intro": "Trzy najpopularniejsze platformy kursów online porównane pod kątem tego, co naprawdę wpływa na zysk: cen planów, prowizji i limitów. Dane z oficjalnych cenników, lipiec 2026.",
+    "table": {
+      "feature": "",
+      "priceFrom": "Zakres cen (miesięcznie)",
+      "priceAnnualNote": "przy rozliczeniu rocznym",
+      "transactionFee": "Prowizja platformy",
+      "processingFee": "Obsługa płatności",
+      "limits": "Kluczowe limity",
+      "freeTrial": "Darmowy okres próbny / plan",
+      "bestFor": "Dla kogo"
+    },
+    "bestFor": {
+      "teachable": "Początkujący, którym zależy na najniższej cenie wejścia i prostym kreatorze.",
+      "thinkific": "Twórcy nastawieni na maksymalną marżę — 0% prowizji na każdym planie.",
+      "kajabi": "Doświadczeni twórcy, którzy chcą kursy, e-mail marketing i lejki w jednym narzędziu."
+    },
+    "summary": {
+      "teachable": "Teachable ma najniższą cenę wejścia z trójki (29 $/mies. przy rozliczeniu rocznym), ale plan Starter pobiera 7,5% prowizji od każdej sprzedaży. Na planach Builder (69 $/mies.) i Growth (139 $/mies.) prowizja spada do 0%. Kreator jest przyjazny początkującym, a płatności (w tym VAT po stronie kupującego) platforma obsługuje za Ciebie. Uważaj na limity kursantów: 100 aktywnych na Starterze, 1000 na Builderze — choć limity znikają po 10 tys. $ sprzedaży rocznie.",
+      "thinkific": "Thinkific nie pobiera prowizji od sprzedaży na żadnym płatnym planie — płacisz tylko za plan i obsługę kart. Basic za 36 $/mies. (przy rozliczeniu rocznym) obejmuje nieograniczoną liczbę opublikowanych kursów i do 10 000 kursantów — najhojniejsze warunki w tym porównaniu. Wyższe plany dodają głównie społeczności, transfer wideo i funkcje marketingowe, więc na Basicu można zostać na długo.",
+      "kajabi": "Kajabi to opcja „wszystko w jednym”: kursy, e-mail marketing, lejki, strona www i społeczności w jednej subskrypcji, z prowizją 0%. Cena jest odpowiednia — od 143 $/mies. przy rozliczeniu rocznym — a limity planów liczą kontakty marketingowe (całą listę e-mail): 2500 na Basic, 25 000 na Growth. Jeśli Kajabi zastąpi osobne narzędzie do e-maili i kreator lejków, rachunek może wyjść na jego korzyść mimo ceny."
+    },
+    "calcCta": "Oblicz swój zysk na wszystkich trzech →"
+  },
+  "review": {
+    "whoTitle": "Dla kogo?",
+    "pricingTitle": "Ceny i opłaty",
+    "prosTitle": "Zalety",
+    "consTitle": "Wady",
+    "verdictTitle": "Werdykt",
+    "faqTitle": "FAQ",
+    "backToCalc": "← Oblicz swój zysk na tej platformie",
+    "table": {
+      "plan": "Plan",
+      "monthly": "Miesięcznie",
+      "annual": "Rocznie (na mies.)",
+      "transactionFee": "Prowizja"
+    }
+  },
+  "platformNotes": {
+    "teachable": {
+      "limits": "Starter: 100 aktywnych kursantów, 5 produktów; Builder: 1000; Growth: 5000. Limity znikają po 10 tys. $ sprzedaży rocznie.",
+      "processing": "Karty USA: 2,9% + 0,30 $; międzynarodowe: 3,9% + 0,30 $."
+    },
+    "thinkific": {
+      "limits": "Do 10 000 aktualnych kursantów na wszystkich płatnych planach; opublikowane kursy bez limitu.",
+      "processing": "Thinkific Payments: 2,9% + 0,30 $ za transakcję."
+    },
+    "kajabi": {
+      "limits": "Limity liczą kontakty marketingowe (Twoją listę e-mail): 2500 Basic, 25 000 Growth, 100 000 Pro.",
+      "processing": "Kajabi Payments: 2,9% + 0,30 $ (Basic), 2,8% (Growth), 2,7% (Pro). Zewnętrzny procesor dodaje 0,5–2% zależnie od planu."
+    }
+  },
+  "reviews": {
+    "teachable": {
+      "metaTitle": "Recenzja Teachable 2026: ceny, prowizje i realne koszty",
+      "metaDesc": "Recenzja Teachable na 2026: aktualne ceny planów, prowizja 7,5% na Starterze, limity kursantów, zalety i wady — i kiedy Teachable to dobry wybór dla Twojego kursu.",
+      "h1": "Recenzja Teachable (2026)",
+      "intro": "Teachable to jedna z najbardziej znanych platform kursów online, używana zarówno przez debiutantów, jak i biznesy z siedmiocyfrowymi przychodami. Jej atutem jest prostota: przejrzysty kreator kursów, gotowy koszyk i podatki obsługiwane za Ciebie. Zanim się zarejestrujesz, zrozum jednak, jak działa prowizja na najtańszym planie.",
+      "who": "Teachable pasuje twórcom, którzy chcą najniższej możliwej ceny startu i nie chcą dotykać konfiguracji płatności ani podatków. Jeśli walidujesz swój pierwszy kurs i spodziewasz się skromnej początkowej sprzedaży, Starter za 29 $/mies. to najtańsze wejście w wielkiej trójce — o ile rozumiesz prowizję 7,5% od każdej sprzedaży i planujesz upgrade wraz ze wzrostem.",
+      "pros": [
+        "Najniższa cena wejścia z wielkiej trójki: Starter za 29 $/mies. przy rozliczeniu rocznym",
+        "Bardzo przyjazny początkującym kreator kursów i koszyk",
+        "Obsługuje unijny VAT i amerykańskie podatki od sprzedaży za Ciebie",
+        "Na planach Builder i Growth prowizja spada do 0%",
+        "Limity kursantów znikają po przekroczeniu 10 tys. $ sprzedaży rocznie"
+      ],
+      "cons": [
+        "Prowizja 7,5% na Starterze uszczupla każdą sprzedaż",
+        "Starter pozwala tylko na 100 aktywnych kursantów i 5 produktów",
+        "Wypłaty i opcje płatności mniej elastyczne niż własny koszyk",
+        "Ograniczona personalizacja wyglądu bez własnego kodu"
+      ],
+      "verdict": "Teachable to właściwy punkt startu, gdy ogranicza Cię budżet, a cenisz prostotę bardziej niż kontrolę. Policz jednak dokładnie: przez prowizję 7,5% na Starterze Thinkific Basic wyprzedza Teachable w zysku netto już przy zaskakująco małym wolumenie. Znajdź swój punkt przecięcia w kalkulatorze na stronie głównej, zanim wybierzesz plan.",
+      "faq": [
+        {
+          "q": "Czy Teachable naprawdę pobiera 7,5% od każdej sprzedaży?",
+          "a": "Tylko na planie Starter. Na Builderze (69 $/mies. przy rozliczeniu rocznym) i Growth (139 $/mies.) prowizja platformy wynosi 0% — pozostaje obsługa kart, ok. 2,9% + 0,30 $, jak wszędzie."
+        },
+        {
+          "q": "Co się stanie, gdy osiągnę limit 100 kursantów na Starterze?",
+          "a": "Trzeba będzie przejść na Builder (do 1000 kursantów). Warto wiedzieć, że Teachable całkowicie znosi limity kursantów, gdy sprzedaż na platformie przekroczy 10 tys. $ rocznie."
+        },
+        {
+          "q": "Czy Teachable ma darmowy plan?",
+          "a": "Teachable oferował ograniczony darmowy plan do budowy i testów kursu; do poważnej sprzedaży potrzebny jest płatny. Aktualne warunki sprawdź w oficjalnym cenniku."
+        }
+      ]
+    },
+    "thinkific": {
+      "metaTitle": "Recenzja Thinkific 2026: co daje prowizja 0%",
+      "metaDesc": "Recenzja Thinkific na 2026: realne ceny planów, dlaczego 0% prowizji ma znaczenie, limit 10 000 kursantów, zalety i wady — i kiedy Thinkific wygrywa z Teachable i Kajabi.",
+      "h1": "Recenzja Thinkific (2026)",
+      "intro": "Sztandarową cechę Thinkific łatwo streścić: 0% prowizji platformy na każdym płatnym planie. Płacisz subskrypcję i standardową obsługę kart — platforma nie bierze nic od Twojej sprzedaży. W połączeniu z nieograniczoną liczbą kursów i limitem 10 000 kursantów na planie startowym to maksymalizator marży w wielkiej trójce.",
+      "who": "Thinkific pasuje twórcom, którzy planują sprzedawać regularnie i chcą zatrzymywać jak największą część każdej sprzedaży. Jeśli spodziewasz się więcej niż kilku sprzedaży miesięcznie, brak prowizji szybko się kumuluje. To także najhojniejszy plan startowy dla budujących katalog: nieograniczone opublikowane kursy od pierwszego dnia.",
+      "pros": [
+        "0% prowizji platformy na wszystkich płatnych planach",
+        "Nieograniczone opublikowane kursy nawet na Basicu (36 $/mies. przy rozliczeniu rocznym)",
+        "Do 10 000 aktualnych kursantów na każdym płatnym planie",
+        "Solidne quizy, certyfikaty i funkcje społeczności",
+        "Natychmiastowy dostęp do przychodów — bez wstrzymywania wypłat"
+      ],
+      "cons": [
+        "Cena wejścia nieco wyższa niż Starter w Teachable",
+        "E-mail marketing jest podstawowy — większość potrzebuje osobnego narzędzia",
+        "Transfer wideo limitowany per plan (100 GB/mies. na Basicu)",
+        "Zaawansowane funkcje, np. członkostwa, dopiero na wyższych planach"
+      ],
+      "verdict": "Pod względem czystej ekonomiki sprzedaży kursów Thinkific to najmocniejszy domyślny wybór w 2026: przewidywalne koszty, zero prowizji i limity, których większość twórców nie osiągnie latami. W naszym kalkulatorze wygrywa w szerokim zakresie scenariuszy. Dodaj dedykowane narzędzie e-mail, a otrzymasz oszczędny zestaw o wysokiej marży.",
+      "faq": [
+        {
+          "q": "Czy Thinkific naprawdę nie pobiera prowizji?",
+          "a": "Tak — na wszystkich płatnych planach prowizja platformy wynosi 0%. Pozostaje obsługa płatności (ok. 2,9% + 0,30 $ za transakcję przez Thinkific Payments), którą w jakiejś formie pobiera każda platforma."
+        },
+        {
+          "q": "Co oznacza limit 10 000 kursantów?",
+          "a": "Wszystkie płatne plany pozwalają na 10 000 aktualnych kursantów. Dla większości twórców to praktycznie bez limitu — przy konwersji 2% potrzebowałbyś publiczności 500 000 osób, żeby wyczerpać go w rok."
+        },
+        {
+          "q": "Czy Thinkific nadaje się do członkostw i społeczności?",
+          "a": "Basic zawiera jedną społeczność; plan Grow (149 $/mies. przy rozliczeniu rocznym) — trzy. Jeśli społeczność to rdzeń Twojego produktu, porównaj z Kajabi, które oferuje wokół niej więcej narzędzi marketingowych."
+        }
+      ]
+    },
+    "kajabi": {
+      "metaTitle": "Recenzja Kajabi 2026: czy cena „wszystko w jednym” się opłaca?",
+      "metaDesc": "Recenzja Kajabi na 2026: realne ceny od 143 $/mies., jak działają limity kontaktów, co zastępuje pakiet all-in-one, zalety i wady — i kiedy Kajabi jest warte swojej ceny.",
+      "h1": "Recenzja Kajabi (2026)",
+      "intro": "Kajabi to premium „wszystko w jednym”: kursy, e-mail marketing, lejki sprzedażowe, strona www, podcasty i społeczności w jednej subskrypcji, z prowizją 0%. Cena to odzwierciedla — plany zaczynają się od 143 $/mies. przy rozliczeniu rocznym — a limity działają inaczej: liczą kontakty marketingowe, czyli całą Twoją listę e-mail, nie tylko płacących kursantów.",
+      "who": "Kajabi pasuje doświadczonym twórcom z istniejącą publicznością i przychodami, którzy obecnie płacą za osobną platformę e-mail, kreator lejków i hosting strony. Jeśli Kajabi zastąpi inne subskrypcje warte 100–200 $/mies., jego cena staje się znacznie rozsądniejsza — a prowadzenie wszystkiego w jednym miejscu ma realną wartość operacyjną.",
+      "pros": [
+        "Prawdziwe „wszystko w jednym”: kursy, e-mail, lejki, strona, społeczności",
+        "0% prowizji platformy na wszystkich planach",
+        "Mocna automatyzacja marketingu na tle platform stricte kursowych",
+        "Dopracowane szablony i koszyk z dobrą konwersją od ręki",
+        "Nieco niższa obsługa płatności na wyższych planach (2,8% Growth, 2,7% Pro)"
+      ],
+      "cons": [
+        "Drogie wejście: 143 $/mies. przy rozliczeniu rocznym, 179 $ miesięcznie",
+        "Limity liczą kontakty — lista 3000 adresów już nie mieści się w Basicu",
+        "Przesada, jeśli chcesz tylko hostować i sprzedawać jeden kurs",
+        "Bardziej stroma krzywa nauki niż w Teachable czy Thinkific"
+      ],
+      "verdict": "Oceniane wyłącznie jako platforma kursowa, Kajabi przegrywa porównanie cenowe — widać to w naszym kalkulatorze. Oceniane jako zamiennik całego stosu marketingowego — może wygrać. Decyzja sprowadza się do jednego pytania: ile płacisz obecnie osobno za e-maile, lejki i hosting? Jeśli ponad 100 $/mies. — Kajabi zasługuje na poważny okres próbny.",
+      "faq": [
+        {
+          "q": "Dlaczego limity Kajabi liczą kontakty, a nie kursantów?",
+          "a": "Bo Kajabi jest też Twoją platformą e-mail marketingu. Każdy subskrybent listy to „kontakt”: Basic pozwala na 2500, Growth na 25 000, Pro na 100 000. Dobieraj plan według wielkości listy e-mail, nie liczby kupujących."
+        },
+        {
+          "q": "Czy Kajabi pobiera prowizje od sprzedaży?",
+          "a": "Kajabi nie bierze udziału w przychodach na żadnym planie. Obsługa przez Kajabi Payments to ok. 2,9% + 0,30 $ na Basicu, 2,8% na Growth i 2,7% na Pro. Zewnętrzny procesor płatności dodaje 0,5–2% zależnie od planu."
+        },
+        {
+          "q": "Czy można wypróbować Kajabi taniej?",
+          "a": "Kajabi oferuje 14-dniowy darmowy okres próbny, a w niektórych regionach wprowadza tańszy plan Starter. Sprawdź oficjalny cennik — i policz, czy zastąpienie pozostałych narzędzi zmienia rachunek."
+        }
+      ]
+    }
+  },
+  "privacy": {
+    "metaTitle": "Polityka prywatności — CourseProfitCalc",
+    "h1": "Polityka prywatności",
+    "body": [
+      "Ta strona to darmowy kalkulator działający w przeglądarce. Wszystkie obliczenia wykonywane są lokalnie: wpisywane liczby (wielkość publiczności, konwersja, cena kursu) nie są nigdzie wysyłane, zapisywane ani udostępniane.",
+      "Nie wymagamy rejestracji i nie zbieramy imion, adresów e-mail ani innych danych osobowych.",
+      "Dostawca hostingu może prowadzić standardowe logi techniczne (adres IP, typ przeglądarki, odwiedzone strony) w celach bezpieczeństwa — jak praktycznie każda strona.",
+      "Strona zawiera linki afiliacyjne do zewnętrznych platform (Teachable, Thinkific, Kajabi). Po kliknięciu strona docelowa może ustawić pliki cookie w celu atrybucji wizyty. Zbieranie danych regulują tam ich polityki prywatności.",
+      "Jeśli kiedykolwiek dodamy analitykę, użyjemy narzędzi bez plików cookie, szanujących prywatność, i zaktualizujemy tę politykę.",
+      "Pytania dotyczące polityki? Skontaktuj się z nami przez dane na stronie."
+    ]
+  },
+  "terms": {
+    "metaTitle": "Regulamin — CourseProfitCalc",
+    "h1": "Regulamin",
+    "body": [
+      "Korzystając z tej strony, akceptujesz niniejsze warunki.",
+      "Kalkulator i cała zawartość strony są udostępniane bezpłatnie, „tak jak są”, wyłącznie w celach informacyjnych i edukacyjnych. Nie stanowią porady finansowej, prawnej ani biznesowej.",
+      "Szacunki kalkulatora to uproszczone modele oparte na publicznie dostępnych cenach i opłatach zewnętrznych platform w momencie sprawdzenia. Rzeczywiste ceny, opłaty, limity i Twoje wyniki mogą się różnić. Przed zakupem zawsze zweryfikuj aktualne warunki na oficjalnej stronie platformy.",
+      "Nie jesteśmy powiązani z Teachable, Thinkific ani Kajabi, ani przez nie sponsorowani. Wszystkie znaki towarowe należą do ich właścicieli.",
+      "Niektóre linki na stronie są linkami afiliacyjnymi: możemy otrzymać prowizję, jeśli zarejestrujesz się przez nie, bez dodatkowych kosztów po Twojej stronie.",
+      "Nie ponosimy odpowiedzialności za decyzje podjęte na podstawie informacji lub szacunków z tej strony."
+    ]
+  }
+}

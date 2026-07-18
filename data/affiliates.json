@@ -1,0 +1,6 @@
+{
+  "_comment": "Replace placeholder URLs with real affiliate links after joining each program. Teachable: partners via Impact (teachable.com/affiliates). Thinkific: PartnerStack (thinkific.com/affiliates). Kajabi: partners.kajabi.com.",
+  "teachable": "https://teachable.com/?via=PLACEHOLDER",
+  "thinkific": "https://www.thinkific.com/?via=PLACEHOLDER",
+  "kajabi": "https://kajabi.com/?via=PLACEHOLDER"
+}

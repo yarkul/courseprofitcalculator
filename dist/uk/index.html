@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор прибутку онлайн-курсу — Teachable vs Thinkific vs Kajabi (2026)</title>
+  <meta name="description" content="Безкоштовний калькулятор: вкажіть розмір аудиторії, конверсію та ціну курсу — і дізнайтеся чистий прибуток на Teachable, Thinkific і Kajabi з урахуванням комісій платформ, еквайрингу та вартості тарифів.">
+  <link rel="canonical" href="https://courseprofitcalc.com/uk/">
+  <link rel="alternate" hreflang="en" href="https://courseprofitcalc.com/">
+  <link rel="alternate" hreflang="ru" href="https://courseprofitcalc.com/ru/">
+  <link rel="alternate" hreflang="pl" href="https://courseprofitcalc.com/pl/">
+  <link rel="alternate" hreflang="uk" href="https://courseprofitcalc.com/uk/">
+  <link rel="alternate" hreflang="cs" href="https://courseprofitcalc.com/cs/">
+  <link rel="alternate" hreflang="es" href="https://courseprofitcalc.com/es/">
+  <link rel="alternate" hreflang="it" href="https://courseprofitcalc.com/it/">
+  <link rel="alternate" hreflang="de" href="https://courseprofitcalc.com/de/">
+  <link rel="alternate" hreflang="x-default" href="https://courseprofitcalc.com/">
+  <meta property="og:title" content="Калькулятор прибутку онлайн-курсу — Teachable vs Thinkific vs Kajabi (2026)">
+  <meta property="og:description" content="Безкоштовний калькулятор: вкажіть розмір аудиторії, конверсію та ціну курсу — і дізнайтеся чистий прибуток на Teachable, Thinkific і Kajabi з урахуванням комісій платформ, еквайрингу та вартості тарифів.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://courseprofitcalc.com/uk/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%88%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="/uk/">📈 CourseProfitCalc</a>
+      <nav class="site-nav"><a href="/uk/" class="active">Калькулятор</a><a href="/uk/comparison/">Порівняння</a><a href="/uk/teachable/">Teachable</a><a href="/uk/thinkific/">Thinkific</a><a href="/uk/kajabi/">Kajabi</a></nav>
+      <select class="lang-switch" aria-label="Language" onchange="location.href=this.value"><option value="/">English</option><option value="/ru/">Русский</option><option value="/pl/">Polski</option><option value="/uk/" selected>Українська</option><option value="/cs/">Čeština</option><option value="/es/">Español</option><option value="/it/">Italiano</option><option value="/de/">Deutsch</option></select>
+    </div>
+  </header>
+  <main class="wrap">
+<section class="hero">
+  <h1>Калькулятор прибутку онлайн-курсу</h1>
+  <p class="intro">Скільки насправді принесе ваш онлайн-курс — після всіх комісій платформи? Введіть свої цифри та порівняйте чистий прибуток на Teachable, Thinkific і Kajabi поруч. Усі ціни — з офіційних сторінок тарифів.</p>
+</section>
+
+<section class="card calc" id="calculator">
+  <div class="calc-grid">
+    <div class="field">
+      <label for="audience">Розмір аудиторії</label>
+      <input type="number" id="audience" min="0" step="100" value="5000" inputmode="numeric">
+      <small>Email-база + залучені підписники в соцмережах, до яких ви дотягуєтеся.</small>
+    </div>
+    <div class="field">
+      <label for="conversion">Конверсія</label>
+      <select id="conversion">
+        <option value="0.5">0,5% — холодна аудиторія</option>
+        <option value="1">1% — типовий старт</option>
+        <option value="2" selected>2% — середня</option>
+        <option value="3">3% — залучена аудиторія</option>
+        <option value="5">5% — сильний особистий бренд</option>
+      </select>
+      <small>Частка аудиторії, яка купить курс протягом року.</small>
+    </div>
+    <div class="field">
+      <label for="price">Ціна курсу, $</label>
+      <input type="number" id="price" min="0" step="1" value="199" inputmode="numeric">
+      <small>Разова ціна курсу в доларах США.</small>
+    </div>
+    <div class="field">
+      <label>Оплата платформи</label>
+      <div class="toggle" role="radiogroup">
+        <label><input type="radio" name="billing" value="annualPerMonth" checked> Річна оплата</label>
+        <label><input type="radio" name="billing" value="monthly"> Щомісячна оплата</label>
+      </div>
+      <small>Річна оплата на 20–25% дешевша на всіх трьох платформах.</small>
+    </div>
+  </div>
+  <div id="results" aria-live="polite"></div>
+  <div id="chart"></div>
+</section>
+
+<section class="prose">
+  <h2>Як рахуємо</h2>
+  <p>Ми припускаємо, що аудиторія конвертується протягом 12 місяців: покупців за рік = аудиторія × конверсія, рівномірно по місяцях. Для кожної платформи автоматично добирається найдешевший тариф, у який ви вписуєтеся (Teachable і Thinkific обмежують кількість студентів, Kajabi — маркетингові контакти, тобто всю вашу базу). Чистий прибуток = виручка − комісія платформи − еквайринг (≈2,9% + $0,30 з продажу) − вартість тарифу. Ціни перевірено на офіційних сторінках у липні 2026.</p>
+</section>
+
+<section class="prose">
+  <h2>Часті запитання</h2>
+  <details class="faq-item"><summary>Яка конверсія реалістична для онлайн-курсу?</summary><p>Для теплої email-бази типовими є 1–3% на рік. Досвідчені автори з сильним брендом досягають 5% і вище; холодна аудиторія із соцмереж часто конвертується нижче 1%. Якщо сумніваєтеся — рахуйте від 1%, а все, що вище, розглядайте як бонус.</p></details><details class="faq-item"><summary>Яка платформа найдешевша для початківця?</summary><p>На папері найдешевший — тариф Starter у Teachable ($29/міс за річної оплати), але він забирає 7,5% з кожного продажу. У Thinkific Basic ($36/міс) комісія 0%, тому вже за кількох продажів на місяць він зазвичай вигідніший. Підставте свої цифри в калькулятор вище — переможець залежить від обсягу.</p></details><details class="faq-item"><summary>Чому Kajabi виглядає дорогим у результатах?</summary><p>Kajabi стартує від $143/міс (за річної оплати), а ліміти тарифів рахують маркетингові контакти — всю вашу email-базу, а не лише покупців. Натомість він включає email-маркетинг, воронки та сайт, що може замінити інші інструменти на $100–200/міс. Калькулятор порівнює лише вартість платформ — враховуйте це.</p></details><details class="faq-item"><summary>Чи актуальні комісії в калькуляторі?</summary><p>Ціни та комісії взято з офіційних сторінок Teachable, Thinkific і Kajabi в липні 2026. Платформи час від часу змінюють тарифи — перед підпискою звірте на офіційній сторінці.</p></details>
+</section>
+
+<section class="prose">
+  <h2>Чому платформу обирають за чистим прибутком, а не за виручкою</h2>
+  <p>Більшість порівнянь платформ зупиняються на ціні тарифу. Але реальний заробіток залежить від трьох складових: місячної вартості тарифу, власної комісії платформи (0–7,5%) та еквайрингу (≈2,9% + $0,30). За малих обсягів вигідний дешевий тариф із високою комісією; зі зростанням продажів його обганяє дорожчий тариф із нульовою комісією. Точка перетину своя для кожної ціни та аудиторії — саме її і знаходить цей калькулятор.</p>
+</section>
+
+<script>window.__APP__={"lang":"uk","platforms":[{"id":"teachable","name":"Teachable","url":"https://teachable.com","freeTrial":true,"trialNote":"free plan available","fitBy":"students12mo","plans":[{"id":"starter","name":"Starter","monthly":39,"annualPerMonth":29,"transactionFeePct":7.5,"limits":{"students":100,"products":5}},{"id":"builder","name":"Builder","monthly":89,"annualPerMonth":69,"transactionFeePct":0,"limits":{"students":1000,"products":10}},{"id":"growth","name":"Growth","monthly":189,"annualPerMonth":139,"transactionFeePct":0,"limits":{"students":5000,"products":50}}],"processing":{"pct":2.9,"fixed":0.3},"notes":{"limitsNote":"Student caps are removed after $10k/year in sales on the platform.","processingNote":"US cards 2.9% + $0.30; international cards 3.9% + $0.30."}},{"id":"thinkific","name":"Thinkific","url":"https://www.thinkific.com","freeTrial":true,"trialNote":"free trial available","fitBy":"students12mo","plans":[{"id":"basic","name":"Basic","monthly":49,"annualPerMonth":36,"transactionFeePct":0,"limits":{"students":10000,"products":null}},{"id":"start","name":"Start","monthly":99,"annualPerMonth":74,"transactionFeePct":0,"limits":{"students":10000,"products":null}},{"id":"grow","name":"Grow","monthly":199,"annualPerMonth":149,"transactionFeePct":0,"limits":{"students":10000,"products":null}}],"processing":{"pct":2.9,"fixed":0.3},"notes":{"limitsNote":"Up to 10,000 current students on all paid plans; unlimited published courses.","processingNote":"Thinkific Payments: 2.9% + $0.30 per transaction."}},{"id":"kajabi","name":"Kajabi","url":"https://kajabi.com","freeTrial":true,"trialNote":"14-day free trial","fitBy":"contacts","plans":[{"id":"basic","name":"Basic","monthly":179,"annualPerMonth":143,"transactionFeePct":0,"limits":{"contacts":2500,"products":5}},{"id":"growth","name":"Growth","monthly":249,"annualPerMonth":199,"transactionFeePct":0,"limits":{"contacts":25000,"products":50}},{"id":"pro","name":"Pro","monthly":499,"annualPerMonth":399,"transactionFeePct":0,"limits":{"contacts":100000,"products":null}}],"processing":{"pct":2.9,"fixed":0.3},"notes":{"limitsNote":"Plan limits are based on marketing contacts (your email list), not just buyers.","processingNote":"Kajabi Payments: 2.9% + $0.30 (Basic), 2.8% (Growth), 2.7% (Pro). Third-party processors add 0.5–2% depending on plan."}}],"affiliates":{"_comment":"Replace placeholder URLs with real affiliate links after joining each program. Teachable: partners via Impact (teachable.com/affiliates). Thinkific: PartnerStack (thinkific.com/affiliates). Kajabi: partners.kajabi.com.","teachable":"https://teachable.com/?via=PLACEHOLDER","thinkific":"https://www.thinkific.com/?via=PLACEHOLDER","kajabi":"https://kajabi.com/?via=PLACEHOLDER"},"i18n":{"results":{"platform":"Платформа","plan":"Тариф","salesMo":"Продажів / міс","grossMo":"Виручка / міс","feesMo":"Комісії / міс","planCostMo":"Тариф / міс","netMo":"Чистий прибуток / міс","netYear":"Чистий прибуток / рік","bestChoice":"Найкращий","overLimit":"Перевищено ліміти","breakEven":"Точка беззбитковості: {n} продажів/міс","breakEvenNone":"За цієї ціни не окупається","chartTitle":"Накопичений чистий прибуток за 12 місяців","chartMonth":"Місяць"},"ctaVisit":"Спробувати {name} безкоштовно"}}</script>
+<script src="/js/calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"CourseProfitCalc","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Безкоштовний калькулятор: вкажіть розмір аудиторії, конверсію та ціну курсу — і дізнайтеся чистий прибуток на Teachable, Thinkific і Kajabi з урахуванням комісій платформ, еквайрингу та вартості тарифів."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Яка конверсія реалістична для онлайн-курсу?","acceptedAnswer":{"@type":"Answer","text":"Для теплої email-бази типовими є 1–3% на рік. Досвідчені автори з сильним брендом досягають 5% і вище; холодна аудиторія із соцмереж часто конвертується нижче 1%. Якщо сумніваєтеся — рахуйте від 1%, а все, що вище, розглядайте як бонус."}},{"@type":"Question","name":"Яка платформа найдешевша для початківця?","acceptedAnswer":{"@type":"Answer","text":"На папері найдешевший — тариф Starter у Teachable ($29/міс за річної оплати), але він забирає 7,5% з кожного продажу. У Thinkific Basic ($36/міс) комісія 0%, тому вже за кількох продажів на місяць він зазвичай вигідніший. Підставте свої цифри в калькулятор вище — переможець залежить від обсягу."}},{"@type":"Question","name":"Чому Kajabi виглядає дорогим у результатах?","acceptedAnswer":{"@type":"Answer","text":"Kajabi стартує від $143/міс (за річної оплати), а ліміти тарифів рахують маркетингові контакти — всю вашу email-базу, а не лише покупців. Натомість він включає email-маркетинг, воронки та сайт, що може замінити інші інструменти на $100–200/міс. Калькулятор порівнює лише вартість платформ — враховуйте це."}},{"@type":"Question","name":"Чи актуальні комісії в калькуляторі?","acceptedAnswer":{"@type":"Answer","text":"Ціни та комісії взято з офіційних сторінок Teachable, Thinkific і Kajabi в липні 2026. Платформи час від часу змінюють тарифи — перед підпискою звірте на офіційній сторінці."}}]}</script>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclosure">Розкриття інформації: деякі посилання на сайті — партнерські. Якщо ви зареєструєтеся за ними, ми можемо отримати комісію — без жодних додаткових витрат для вас. Так ми підтримуємо безкоштовний калькулятор. На розрахунки це не впливає: ціни та комісії взято з офіційних сторінок платформ.</p>
+      <p class="disclosure">Інструмент надає приблизні оцінки виключно з освітньою метою. Реальний результат залежить від вашої аудиторії, маркетингу та продукту. Не є фінансовою консультацією.</p>
+      <p class="footer-links"><a href="/uk/privacy/">Політика конфіденційності</a> · <a href="/uk/terms/">Умови використання</a></p>
+      <p class="footer-langs"><a href="/" hreflang="en">English</a> · <a href="/ru/" hreflang="ru">Русский</a> · <a href="/pl/" hreflang="pl">Polski</a> · <a href="/uk/" hreflang="uk">Українська</a> · <a href="/cs/" hreflang="cs">Čeština</a> · <a href="/es/" hreflang="es">Español</a> · <a href="/it/" hreflang="it">Italiano</a> · <a href="/de/" hreflang="de">Deutsch</a></p>
+      <p class="copyright">© 2026 CourseProfitCalc</p>
+    </div>
+  </footer>
+</body>
+</html>
