@@ -2,7 +2,7 @@
   "name": "course-profit-calc",
   "version": "1.0.0",
   "private": true,
-  "description": "Online course profit calculator + platform comparison (Teachable / Thinkific / Kajabi). Static multilingual site.",
+  "description": "Online course profit calculator + platform comparison (Teachable / Thinkific / Systeme.io). Static multilingual site.",
   "scripts": {
     "build": "node build.js",
     "serve": "node serve.js"

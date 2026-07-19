@@ -14,10 +14,10 @@
     }
   },
   "home": {
-    "metaTitle": "Kalkulačka zisku z online kurzu — Teachable vs Thinkific vs Kajabi (2026)",
-    "metaDesc": "Bezplatná kalkulačka: zadejte velikost publika, konverzní poměr a cenu kurzu a zjistěte skutečný čistý zisk na Teachable, Thinkific a Kajabi — po poplatcích platformy, transakčních poplatcích a ceně tarifu.",
+    "metaTitle": "Kalkulačka zisku z online kurzu — Teachable vs Thinkific vs Systeme.io (2026)",
+    "metaDesc": "Bezplatná kalkulačka: zadejte velikost publika, konverzní poměr a cenu kurzu a zjistěte skutečný čistý zisk na Teachable, Thinkific a Systeme.io — po poplatcích platformy, transakčních poplatcích a ceně tarifu.",
     "h1": "Kalkulačka zisku z online kurzu",
-    "intro": "Kolik váš online kurz skutečně vydělá — po všech poplatcích platformy? Zadejte svá čísla a porovnejte čistý zisk na Teachable, Thinkific a Kajabi vedle sebe. Všechny ceny pocházejí z oficiálních ceníků.",
+    "intro": "Kolik váš online kurz skutečně vydělá — po všech poplatcích platformy? Zadejte svá čísla a porovnejte čistý zisk na Teachable, Thinkific a Systeme.io vedle sebe. Všechny ceny pocházejí z oficiálních ceníků.",
     "form": {
       "audience": "Velikost publika",
       "audienceHint": "E-mailový seznam + zapojení sledující na sociálních sítích.",
@@ -53,7 +53,7 @@
     },
     "how": {
       "title": "Jak výpočet funguje",
-      "body": "Předpokládáme, že publikum konvertuje během 12 měsíců: kupující za rok = publikum × konverze, rovnoměrně rozložené po měsících. Pro každou platformu automaticky vybíráme nejlevnější tarif, do kterého se vejdete (Teachable a Thinkific omezují počet studentů, Kajabi marketingové kontakty — celý váš seznam). Čistý zisk = tržby − provize platformy − zpracování plateb (≈2,9 % + 0,30 $ za prodej) − cena tarifu. Ceny ověřeny v oficiálních cenících v červenci 2026."
+      "body": "Předpokládáme, že publikum konvertuje během 12 měsíců: kupující za rok = publikum × konverze, rovnoměrně rozložené po měsících. Pro každou platformu automaticky vybíráme nejlevnější tarif, do kterého se vejdete (Teachable a Thinkific omezují počet studentů, Systeme.io kontakty — celý váš seznam). Čistý zisk = tržby − provize platformy − zpracování plateb (≈2,9 % + 0,30 $ za prodej) − cena tarifu. Ceny ověřeny v oficiálních cenících v červenci 2026."
     },
     "faqTitle": "Časté dotazy",
     "faq": [
@@ -66,12 +66,12 @@
         "a": "Na papíře je nejlevnější tarif Starter od Teachable (29 $/měs. při roční platbě), ale strhává 7,5 % z každého prodeje. Thinkific Basic (36 $/měs.) má 0% provizi, takže obvykle vítězí už při několika prodejích měsíčně. Dosaďte svá čísla do kalkulačky výše — vítěz závisí na objemu."
       },
       {
-        "q": "Proč Kajabi ve výsledcích vypadá draze?",
-        "a": "Kajabi začíná na 143 $/měs. (při roční platbě) a limity tarifů počítají marketingové kontakty — celý váš e-mailový seznam, ne jen kupující. Výměnou obsahuje e-mail marketing, prodejní trychtýře a web, což může nahradit jiné nástroje za 100–200 $/měs. Kalkulačka srovnává jen náklady platforem — počítejte s tím."
+        "q": "Je Systeme.io opravdu zdarma na začátek?",
+        "a": "Ano — tarif Free (2 000 kontaktů, 1 kurz, 3 trychtýře) nemá časové omezení a neúčtuje žádnou transakční provizi. Je to jediná platforma z tohoto srovnání, na které můžete prodávat dřív, než za cokoliv zaplatíte."
       },
       {
         "q": "Jsou poplatky v kalkulačce aktuální?",
-        "a": "Ceny a poplatky byly převzaty z oficiálních ceníků Teachable, Thinkific a Kajabi v červenci 2026. Platformy ceníky občas mění — před předplacením si je vždy ověřte na oficiální stránce."
+        "a": "Ceny a poplatky byly převzaty z oficiálních ceníků Teachable, Thinkific a Systeme.io v červenci 2026. Platformy ceníky občas mění — před předplacením si je vždy ověřte na oficiální stránce."
       }
     ],
     "seoBlock": {
@@ -80,9 +80,9 @@
     }
   },
   "comparison": {
-    "metaTitle": "Teachable vs Thinkific vs Kajabi: srovnání cen a poplatků (2026)",
-    "metaDesc": "Srovnání Teachable, Thinkific a Kajabi v roce 2026: ceny tarifů, transakční poplatky, zpracování plateb, limity studentů a pro koho se každá platforma hodí.",
-    "h1": "Teachable vs Thinkific vs Kajabi (2026)",
+    "metaTitle": "Teachable vs Thinkific vs Systeme.io: srovnání cen a poplatků (2026)",
+    "metaDesc": "Srovnání Teachable, Thinkific a Systeme.io v roce 2026: ceny tarifů, transakční poplatky, zpracování plateb, limity studentů a pro koho se každá platforma hodí.",
+    "h1": "Teachable vs Thinkific vs Systeme.io (2026)",
     "intro": "Tři nejpopulárnější platformy pro online kurzy ve srovnání podle toho, co skutečně ovlivňuje zisk: cen tarifů, provizí a limitů. Data z oficiálních ceníků, červenec 2026.",
     "table": {
       "feature": "",
@@ -97,12 +97,12 @@
     "bestFor": {
       "teachable": "Začátečníci, kterým záleží na nejnižší vstupní ceně a jednoduchém editoru.",
       "thinkific": "Tvůrci zaměření na maximální marži — 0% provize na všech tarifech.",
-      "kajabi": "Zavedení tvůrci, kteří chtějí kurzy, e-mail marketing a trychtýře v jednom nástroji."
+      "systeme": "Začátečníci s nulovým rozpočtem, kteří chtějí start za 0 $ bez transakčních provizí."
     },
     "summary": {
       "teachable": "Teachable má nejnižší vstupní cenu z trojice (29 $/měs. při roční platbě), ale tarif Starter strhává 7,5 % z každého prodeje. Na tarifech Builder (69 $/měs.) a Growth (139 $/měs.) klesá provize na 0 %. Editor je přívětivý k začátečníkům a platby (včetně DPH na straně kupujícího) řeší platforma za vás. Hlídejte limity studentů: 100 aktivních na Starteru, 1 000 na Builderu — limity ovšem mizí po 10 tis. $ prodejů ročně.",
       "thinkific": "Thinkific nestrhává provizi z prodejů na žádném placeném tarifu — platíte jen tarif a zpracování karet. Basic za 36 $/měs. (při roční platbě) zahrnuje neomezený počet publikovaných kurzů a až 10 000 studentů — nejštědřejší podmínky v tomto srovnání. Vyšší tarify přidávají hlavně komunity, video přenosy a marketingové funkce, takže na Basicu lze zůstat dlouho.",
-      "kajabi": "Kajabi je volba „vše v jednom“: kurzy, e-mail marketing, trychtýře, web a komunity v jednom předplatném, s 0% provizí. Cena tomu odpovídá — od 143 $/měs. při roční platbě — a limity tarifů počítají marketingové kontakty (celý e-mailový seznam): 2 500 na Basic, 25 000 na Growth. Pokud Kajabi nahradí samostatný e-mailový nástroj a tvůrce trychtýřů, může matematika vyjít v jeho prospěch i přes cenu."
+      "systeme": "Systeme.io je rozpočtová volba: skutečně použitelný tarif zdarma (2 000 kontaktů, 1 kurz, 3 trychtýře) a 0% transakční provize na všech tarifech, včetně Free. Startup (14 $/měs. při roční platbě) odemyká neomezené trychtýře a 5 kurzů; Webinar (39 $/měs.) zvedá limit kontaktů na 10 000 a přidává automatizované webináře. Pokud začínáte od nuly, je to jediná ze tří platforem, na které lze vydělávat ještě před prvním prodejem."
     },
     "calcCta": "Spočítat svůj zisk na všech třech →"
   },
@@ -130,9 +130,9 @@
       "limits": "Až 10 000 aktuálních studentů na všech placených tarifech; publikované kurzy bez omezení.",
       "processing": "Thinkific Payments: 2,9 % + 0,30 $ za transakci."
     },
-    "kajabi": {
-      "limits": "Limity počítají marketingové kontakty (váš e-mailový seznam): 2 500 Basic, 25 000 Growth, 100 000 Pro.",
-      "processing": "Kajabi Payments: 2,9 % + 0,30 $ (Basic), 2,8 % (Growth), 2,7 % (Pro). Externí brána přidává 0,5–2 % podle tarifu."
+    "systeme": {
+      "limits": "Limity počítají kontakty (váš e-mailový seznam): 2 000 Free, 5 000 Startup, 10 000 Webinar, neomezeně na nejvyšším tarifu.",
+      "processing": "Systeme.io si nebere žádnou provizi (0 %) z prodejů na žádném tarifu, včetně Free. Zpracování karet přes Stripe/PayPal stojí cca 2,9 % + 0,30 $."
     }
   },
   "reviews": {
@@ -173,7 +173,7 @@
     },
     "thinkific": {
       "metaTitle": "Recenze Thinkific 2026: co znamená provize 0 %",
-      "metaDesc": "Recenze Thinkific pro rok 2026: skutečné ceny tarifů, proč záleží na 0% provizi, limit 10 000 studentů, výhody a nevýhody — a kdy Thinkific poráží Teachable a Kajabi.",
+      "metaDesc": "Recenze Thinkific pro rok 2026: skutečné ceny tarifů, proč záleží na 0% provizi, limit 10 000 studentů, výhody a nevýhody — a kdy Thinkific poráží Teachable a Systeme.io.",
       "h1": "Recenze Thinkific (2026)",
       "intro": "Hlavní přednost Thinkific lze shrnout jednou větou: 0% provize platformy na každém placeném tarifu. Platíte předplatné a standardní zpracování karet — platforma si z prodejů nebere nic. V kombinaci s neomezeným počtem kurzů a limitem 10 000 studentů už na vstupním tarifu je to maximalizátor marže velké trojky.",
       "who": "Thinkific sedí tvůrcům, kteří plánují prodávat pravidelně a chtějí si nechat co největší část každého prodeje. Pokud čekáte víc než pár prodejů měsíčně, absence provize se rychle sčítá. Je to také nejštědřejší vstupní tarif pro budovatele katalogu: neomezené publikované kurzy od prvního dne.",
@@ -202,42 +202,42 @@
         },
         {
           "q": "Hodí se Thinkific pro členství a komunity?",
-          "a": "Basic zahrnuje jednu komunitu; tarif Grow (149 $/měs. při roční platbě) tři. Pokud je komunita jádrem vašeho produktu, porovnejte s Kajabi, které kolem ní nabízí víc marketingových nástrojů."
+          "a": "Basic zahrnuje jednu komunitu; tarif Grow (149 $/měs. při roční platbě) tři. Pokud je komunita jádrem vašeho produktu, porovnejte se Systeme.io, které kolem ní nabízí víc marketingových nástrojů."
         }
       ]
     },
-    "kajabi": {
-      "metaTitle": "Recenze Kajabi 2026: vyplatí se cena „vše v jednom“?",
-      "metaDesc": "Recenze Kajabi pro rok 2026: skutečné ceny od 143 $/měs., jak fungují limity kontaktů, co nahrazuje balík vše v jednom, výhody a nevýhody — a kdy Kajabi stojí za příplatek.",
-      "h1": "Recenze Kajabi (2026)",
-      "intro": "Kajabi je prémiové „vše v jednom“: kurzy, e-mail marketing, prodejní trychtýře, web, podcasty a komunity v jednom předplatném, s 0% provizí. Cena tomu odpovídá — tarify začínají na 143 $/měs. při roční platbě — a limity fungují jinak: počítají marketingové kontakty, tedy celý váš e-mailový seznam, ne jen platící studenty.",
-      "who": "Kajabi sedí zavedeným tvůrcům s existujícím publikem a tržbami, kteří dnes platí za samostatnou e-mailovou platformu, tvůrce trychtýřů a hosting webu. Pokud Kajabi nahradí jiná předplatná za 100–200 $/měs., jeho cenovka vypadá mnohem rozumněji — a provozování všeho na jednom místě má reálnou provozní hodnotu.",
+    "systeme": {
+      "metaTitle": "Recenze Systeme.io 2026: je tarif zdarma opravdu použitelný?",
+      "metaDesc": "Recenze Systeme.io pro rok 2026: skutečné ceny od 0 $/měs., jak fungují limity podle kontaktů, 0% transakční provize na všech tarifech, výhody a nevýhody — a kdy Systeme.io poráží Teachable a Thinkific.",
+      "h1": "Recenze Systeme.io (2026)",
+      "intro": "Systeme.io je rozpočtové „vše v jednom“: kurzy, prodejní trychtýře, e-mail marketing a správa affiliate programu v jednom předplatném — s tarifem zdarma, na kterém se dá skutečně prodávat, a 0% transakční provizí na všech úrovních, včetně Free. Je to nejnovější ze tří srovnávaných platforem a zdaleka nejlevnější.",
+      "who": "Systeme.io sedí tvůrcům, kteří začínají od nuly: bez existujícího publika, bez rozpočtu na měsíční předplatné a bez chuti odevzdávat platformě podíl ze svých prvních prodejů. Hodí se i každému, kdo chce mít trychtýře a e-mail marketing spojené s kurzem, místo aby je kupoval zvlášť.",
       "pros": [
-        "Skutečné „vše v jednom“: kurzy, e-mail, trychtýře, web, komunity",
-        "0% provize platformy na všech tarifech",
-        "Silná marketingová automatizace oproti čistě kurzovým platformám",
-        "Vyladěné šablony a pokladna s dobrou konverzí od začátku",
-        "Mírně levnější zpracování na vyšších tarifech (2,8 % Growth, 2,7 % Pro)"
+        "Skutečně použitelný tarif zdarma: 2 000 kontaktů, 1 kurz, 3 trychtýře, 0 $/měs. natrvalo",
+        "0% transakční provize platformy na všech tarifech, včetně Free",
+        "Trychtýře a e-mail marketing jsou součástí balíčku, ne prodávané zvlášť",
+        "Tarif Startup odemyká neomezené trychtýře za 14 $/měs. při roční platbě",
+        "Správa affiliate programu je součástí každého tarifu"
       ],
       "cons": [
-        "Drahý vstup: 143 $/měs. při roční platbě, 179 $ měsíčně",
-        "Limity počítají kontakty — seznam 3 000 adres se už do Basicu nevejde",
-        "Zbytečně velké, pokud chcete jen hostovat a prodávat jeden kurz",
-        "Strmější křivka učení než u Teachable či Thinkific"
+        "Editor kurzů je méně vyladěný než u Teachable či Thinkific",
+        "Tarif zdarma je omezen na 1 kurz a 2 000 kontaktů",
+        "Méně funkcí specifických pro kurzy (kvízy, certifikáty, postupné zpřístupňování) než u specializovaných platforem",
+        "Menší komunita a méně integrací než u zavedenější konkurence"
       ],
-      "verdict": "Posuzováno čistě jako platforma pro kurzy, Kajabi cenové srovnání prohrává — je to vidět v naší kalkulačce. Posuzováno jako náhrada celého marketingového stacku, může vyhrát. Rozhodnutí se točí kolem jediné otázky: kolik dnes platíte zvlášť za e-maily, trychtýře a hosting? Pokud přes 100 $/měs., Kajabi si zaslouží pořádnou zkušební verzi.",
+      "verdict": "Pokud je vaší prioritou start za 0 $ bez transakčních provizí, Systeme.io jednoznačně vyhrává — žádná jiná platforma z tohoto srovnání nedovolí prodávat dřív, než za cokoliv zaplatíte. Jakmile tarif zdarma přerostete, Startup za 14 $/měs. při roční platbě zůstává výrazně levnější než Teachable nebo Thinkific za srovnatelné funkce. Cenou je méně propracovaný zážitek při tvorbě kurzu — spočítejte si v kalkulačce výše, jestli úspora tuhle nevýhodu vyváží.",
       "faq": [
         {
-          "q": "Proč limity Kajabi počítají kontakty, a ne studenty?",
-          "a": "Protože Kajabi je zároveň vaše e-mailová marketingová platforma. Každý odběratel v seznamu je „kontakt“: Basic povoluje 2 500, Growth 25 000, Pro 100 000. Tarif volte podle velikosti e-mailového seznamu, ne podle očekávaných kupujících."
+          "q": "Je tarif zdarma u Systeme.io opravdu zdarma navždy?",
+          "a": "Ano — nejde o zkušební verzi. Tarif zdarma (2 000 kontaktů, 1 kurz, 3 trychtýře) nemá časové omezení a neúčtuje žádnou transakční provizi, i když časem budete chtít upgradovat kvůli více kurzům nebo kontaktům."
         },
         {
-          "q": "Účtuje si Kajabi provize z prodejů?",
-          "a": "Kajabi si nebere podíl z tržeb na žádném tarifu. Zpracování přes Kajabi Payments je cca 2,9 % + 0,30 $ na Basicu, 2,8 % na Growth a 2,7 % na Pro. Externí platební brána přidává 0,5–2 % podle tarifu."
+          "q": "Bere si Systeme.io podíl z mých prodejů?",
+          "a": "Na žádném tarifu, včetně Free, si platforma nebere žádnou provizi. Stále platíte standardní zpracování karet (cca 2,9 % + 0,30 $ za prodej) přes Stripe nebo PayPal, stejně jako u každé platformy v tomto srovnání."
         },
         {
-          "q": "Dá se Kajabi vyzkoušet levněji?",
-          "a": "Kajabi nabízí 14denní zkušební verzi zdarma a v některých regionech zavádí levnější tarif Starter. Zkontrolujte oficiální ceník — a spočítejte, zda náhrada ostatních nástrojů změní výslednou matematiku."
+          "q": "Co se stane, když narazím na limit 2 000 kontaktů?",
+          "a": "Bude potřeba upgradovat na Startup (14 $/měs. při roční platbě) na 5 000 kontaktů a neomezené trychtýře, nebo na Webinar (39 $/měs.) na 10 000 kontaktů a automatizované webináře."
         }
       ]
     }
@@ -249,7 +249,7 @@
       "Tento web je bezplatná kalkulačka běžící v prohlížeči. Všechny výpočty probíhají lokálně: čísla, která zadáte (velikost publika, konverze, cena kurzu), se nikam neodesílají, neukládají ani nesdílejí.",
       "Nevyžadujeme registraci a nesbíráme jména, e-mailové adresy ani jiné osobní údaje.",
       "Poskytovatel hostingu může vést standardní technické logy (IP adresa, typ prohlížeče, navštívené stránky) z bezpečnostních důvodů — jako prakticky každý web.",
-      "Web obsahuje affiliate odkazy na platformy třetích stran (Teachable, Thinkific, Kajabi). Po kliknutí může cílový web nastavit cookies pro atribuci návštěvy. Sběr dat se tam řídí jejich zásadami ochrany soukromí.",
+      "Web obsahuje affiliate odkazy na platformy třetích stran (Teachable, Thinkific, Systeme.io). Po kliknutí může cílový web nastavit cookies pro atribuci návštěvy. Sběr dat se tam řídí jejich zásadami ochrany soukromí.",
       "Pokud někdy přidáme analytiku, použijeme nástroje bez cookies respektující soukromí a tyto zásady aktualizujeme.",
       "Dotazy k zásadám? Kontaktujte nás přes údaje na webu."
     ]
@@ -261,7 +261,7 @@
       "Používáním tohoto webu souhlasíte s těmito podmínkami.",
       "Kalkulačka a veškerý obsah webu jsou poskytovány zdarma, „tak jak jsou“, výhradně pro informační a vzdělávací účely. Nejedná se o finanční, právní ani obchodní poradenství.",
       "Odhady kalkulačky jsou zjednodušené modely založené na veřejně uvedených cenách a poplatcích platforem třetích stran v době ověření. Skutečné ceny, poplatky, limity i vaše výsledky se mohou lišit. Před nákupem si vždy ověřte aktuální podmínky na oficiálním webu platformy.",
-      "Nejsme spojeni s Teachable, Thinkific ani Kajabi a nejsme jimi sponzorováni. Všechny ochranné známky patří jejich vlastníkům.",
+      "Nejsme spojeni s Teachable, Thinkific ani Systeme.io a nejsme jimi sponzorováni. Všechny ochranné známky patří jejich vlastníkům.",
       "Některé odkazy na webu jsou affiliate odkazy: pokud se přes ně zaregistrujete, můžeme získat provizi bez dodatečných nákladů na vaší straně.",
       "Neneseme odpovědnost za rozhodnutí učiněná na základě informací nebo odhadů z tohoto webu."
     ]

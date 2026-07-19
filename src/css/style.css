@@ -111,7 +111,7 @@ small, .note { color: var(--ink-2); font-size: 0.85rem; }
 .av-lg { width: 46px; height: 46px; border-radius: 14px; font-size: 1.3rem; vertical-align: middle; }
 .av-teachable { background: linear-gradient(135deg, var(--series-1), color-mix(in srgb, var(--series-1) 55%, #000)); }
 .av-thinkific { background: linear-gradient(135deg, var(--series-2), color-mix(in srgb, var(--series-2) 55%, #000)); }
-.av-kajabi { background: linear-gradient(135deg, var(--series-3), color-mix(in srgb, var(--series-3) 55%, #000)); }
+.av-systeme { background: linear-gradient(135deg, var(--series-3), color-mix(in srgb, var(--series-3) 55%, #000)); }
 .hero-review .avatar { -webkit-text-fill-color: #fff; }
 
 /* cards */

@@ -14,10 +14,10 @@
     }
   },
   "home": {
-    "metaTitle": "Calcolatore di profitto per corsi online — Teachable vs Thinkific vs Kajabi (2026)",
-    "metaDesc": "Calcolatore gratuito: inserisci la dimensione del pubblico, il tasso di conversione e il prezzo del corso per vedere il profitto netto reale su Teachable, Thinkific e Kajabi — al netto di commissioni della piattaforma, costi di transazione e costo del piano.",
+    "metaTitle": "Calcolatore di profitto per corsi online — Teachable vs Thinkific vs Systeme.io (2026)",
+    "metaDesc": "Calcolatore gratuito: inserisci la dimensione del pubblico, il tasso di conversione e il prezzo del corso per vedere il profitto netto reale su Teachable, Thinkific e Systeme.io — al netto di commissioni della piattaforma, costi di transazione e costo del piano.",
     "h1": "Calcolatore di profitto per corsi online",
-    "intro": "Quanto guadagnerà davvero il tuo corso online — dopo tutte le commissioni della piattaforma? Inserisci i tuoi numeri e confronta il profitto netto su Teachable, Thinkific e Kajabi fianco a fianco. Tutti i prezzi provengono dalle pagine ufficiali.",
+    "intro": "Quanto guadagnerà davvero il tuo corso online — dopo tutte le commissioni della piattaforma? Inserisci i tuoi numeri e confronta il profitto netto su Teachable, Thinkific e Systeme.io fianco a fianco. Tutti i prezzi provengono dalle pagine ufficiali.",
     "form": {
       "audience": "Dimensione del pubblico",
       "audienceHint": "Lista email + follower coinvolti sui social media.",
@@ -53,7 +53,7 @@
     },
     "how": {
       "title": "Come funziona il calcolo",
-      "body": "Assumiamo che il pubblico converta nell'arco di 12 mesi: acquirenti annui = pubblico × conversione, distribuiti uniformemente per mese. Per ogni piattaforma scegliamo automaticamente il piano più economico adatto ai tuoi numeri (Teachable e Thinkific limitano gli studenti; Kajabi limita i contatti marketing — tutta la tua lista). Profitto netto = ricavi − commissione della piattaforma − elaborazione pagamenti (≈2,9% + 0,30 $ a vendita) − costo del piano. Prezzi verificati sulle pagine ufficiali a luglio 2026."
+      "body": "Assumiamo che il pubblico converta nell'arco di 12 mesi: acquirenti annui = pubblico × conversione, distribuiti uniformemente per mese. Per ogni piattaforma scegliamo automaticamente il piano più economico adatto ai tuoi numeri (Teachable e Thinkific limitano gli studenti; Systeme.io limita i contatti — tutta la tua lista). Profitto netto = ricavi − commissione della piattaforma − elaborazione pagamenti (≈2,9% + 0,30 $ a vendita) − costo del piano. Prezzi verificati sulle pagine ufficiali a luglio 2026."
     },
     "faqTitle": "Domande frequenti",
     "faq": [
@@ -66,12 +66,12 @@
         "a": "Sulla carta il piano Starter di Teachable è il più economico (29 $/mese con fatturazione annuale), ma trattiene il 7,5% da ogni vendita. Thinkific Basic (36 $/mese) ha lo 0% di commissioni, quindi di solito vince già con poche vendite al mese. Inserisci i tuoi numeri nel calcolatore qui sopra — il vincitore dipende dal volume."
       },
       {
-        "q": "Perché Kajabi sembra costoso nei risultati?",
-        "a": "Kajabi parte da 143 $/mese (fatturazione annuale) e i limiti dei piani contano i contatti marketing — tutta la tua lista email, non solo gli acquirenti. In cambio include email marketing, funnel e sito web, che possono sostituire altri strumenti da 100–200 $/mese. Il calcolatore confronta solo i costi delle piattaforme — tienine conto."
+        "q": "Systeme.io è davvero gratuito per iniziare?",
+        "a": "Sì — il piano Free (2.000 contatti, 1 corso, 3 funnel) non ha limiti di tempo e applica lo 0% di commissioni sulle transazioni. È l'unica piattaforma di questo confronto su cui puoi vendere prima di pagare qualsiasi cosa."
       },
       {
         "q": "Le commissioni del calcolatore sono aggiornate?",
-        "a": "Prezzi e commissioni sono stati presi dalle pagine ufficiali di Teachable, Thinkific e Kajabi a luglio 2026. Le piattaforme cambiano i listini di tanto in tanto — verifica sempre sulla pagina ufficiale prima di abbonarti."
+        "a": "Prezzi e commissioni sono stati presi dalle pagine ufficiali di Teachable, Thinkific e Systeme.io a luglio 2026. Le piattaforme cambiano i listini di tanto in tanto — verifica sempre sulla pagina ufficiale prima di abbonarti."
       }
     ],
     "seoBlock": {
@@ -80,9 +80,9 @@
     }
   },
   "comparison": {
-    "metaTitle": "Teachable vs Thinkific vs Kajabi: confronto prezzi e commissioni (2026)",
-    "metaDesc": "Confronto tra Teachable, Thinkific e Kajabi nel 2026: prezzi dei piani, commissioni di transazione, elaborazione pagamenti, limiti studenti e per chi è più adatta ogni piattaforma.",
-    "h1": "Teachable vs Thinkific vs Kajabi (2026)",
+    "metaTitle": "Teachable vs Thinkific vs Systeme.io: confronto prezzi e commissioni (2026)",
+    "metaDesc": "Confronto tra Teachable, Thinkific e Systeme.io nel 2026: prezzi dei piani, commissioni di transazione, elaborazione pagamenti, limiti studenti e per chi è più adatta ogni piattaforma.",
+    "h1": "Teachable vs Thinkific vs Systeme.io (2026)",
     "intro": "Le tre piattaforme per corsi online più popolari, confrontate su ciò che influisce davvero sul profitto: prezzi dei piani, commissioni e limiti. Dati dalle pagine ufficiali, luglio 2026.",
     "table": {
       "feature": "",
@@ -97,12 +97,12 @@
     "bestFor": {
       "teachable": "Principianti che vogliono il prezzo d'ingresso più basso e un editor semplice.",
       "thinkific": "Creator concentrati sul massimo margine — 0% di commissioni su ogni piano.",
-      "kajabi": "Creator affermati che vogliono corsi, email marketing e funnel in un unico strumento."
+      "systeme": "Chi parte da zero e vuole iniziare a 0 $ senza commissioni sulle transazioni."
     },
     "summary": {
       "teachable": "Teachable ha il prezzo d'ingresso più basso dei tre (29 $/mese con fatturazione annuale), ma il piano Starter applica una commissione del 7,5% su ogni vendita. La commissione scende allo 0% su Builder (69 $/mese) e Growth (139 $/mese). L'editor è adatto ai principianti e i pagamenti (inclusa l'IVA lato acquirente) sono gestiti dalla piattaforma. Attenzione ai limiti: 100 studenti attivi su Starter, 1.000 su Builder — anche se i limiti decadono dopo 10.000 $ di vendite annue.",
       "thinkific": "Thinkific non applica commissioni sulle vendite in nessun piano a pagamento — paghi solo il piano e l'elaborazione delle carte. Basic a 36 $/mese (fatturazione annuale) include corsi pubblicati illimitati e fino a 10.000 studenti: le condizioni più generose di questo confronto. I piani superiori aggiungono soprattutto community, banda video e funzioni di marketing, quindi si può restare su Basic a lungo.",
-      "kajabi": "Kajabi è l'opzione tutto in uno: corsi, email marketing, funnel, sito e community in un unico abbonamento, con 0% di commissioni. Il prezzo lo riflette — da 143 $/mese con fatturazione annuale — e i limiti contano i contatti marketing (tutta la lista email): 2.500 su Basic, 25.000 su Growth. Se Kajabi sostituisce uno strumento email e un funnel builder separati, i conti possono tornare a suo favore nonostante il prezzo."
+      "systeme": "Systeme.io è la scelta economica: un piano gratuito davvero utilizzabile (2.000 contatti, 1 corso, 3 funnel) e 0% di commissioni su ogni livello, incluso Free. Startup (14 $/mese con fatturazione annuale) sblocca funnel illimitati e 5 corsi; Webinar (39 $/mese) alza il limite dei contatti a 10.000 e aggiunge i webinar automatizzati. Se parti da zero ricavi, è l'unica delle tre piattaforme che puoi usare in modo redditizio ancora prima della prima vendita."
     },
     "calcCta": "Calcola il tuo profitto su tutte e tre →"
   },
@@ -130,9 +130,9 @@
       "limits": "Fino a 10.000 studenti attuali su tutti i piani a pagamento; corsi pubblicati illimitati.",
       "processing": "Thinkific Payments: 2,9% + 0,30 $ a transazione."
     },
-    "kajabi": {
-      "limits": "I limiti contano i contatti marketing (la tua lista email): 2.500 Basic, 25.000 Growth, 100.000 Pro.",
-      "processing": "Kajabi Payments: 2,9% + 0,30 $ (Basic), 2,8% (Growth), 2,7% (Pro). Un processore esterno aggiunge lo 0,5–2% a seconda del piano."
+    "systeme": {
+      "limits": "I limiti contano i contatti (la tua lista email): 2.000 Free, 5.000 Startup, 10.000 Webinar, illimitati sul piano più alto.",
+      "processing": "Systeme.io non trattiene nulla su nessuna vendita, su nessun piano, Free incluso. L'elaborazione carte via Stripe/PayPal è di circa 2,9% + 0,30 $."
     }
   },
   "reviews": {
@@ -173,7 +173,7 @@
     },
     "thinkific": {
       "metaTitle": "Recensione Thinkific 2026: lo 0% di commissioni spiegato",
-      "metaDesc": "Recensione di Thinkific per il 2026: prezzi reali dei piani, perché lo 0% di commissioni conta, la soglia di 10.000 studenti, pro e contro — e quando Thinkific batte Teachable e Kajabi.",
+      "metaDesc": "Recensione di Thinkific per il 2026: prezzi reali dei piani, perché lo 0% di commissioni conta, la soglia di 10.000 studenti, pro e contro — e quando Thinkific batte Teachable e Systeme.io.",
       "h1": "Recensione Thinkific (2026)",
       "intro": "La caratteristica di punta di Thinkific si riassume in una frase: 0% di commissioni della piattaforma su ogni piano a pagamento. Paghi l'abbonamento e la normale elaborazione carte — la piattaforma non trattiene nulla dalle tue vendite. Con corsi illimitati e una soglia di 10.000 studenti già sul piano base, è il massimizzatore di margine dei tre grandi.",
       "who": "Thinkific è adatto ai creator che intendono vendere con costanza e vogliono tenere per sé la quota maggiore di ogni vendita. Se ti aspetti più di qualche vendita al mese, l'assenza di commissioni si accumula in fretta. È anche il piano d'ingresso più generoso per chi costruisce un catalogo: corsi pubblicati illimitati dal primo giorno.",
@@ -202,42 +202,42 @@
         },
         {
           "q": "Thinkific va bene per membership e community?",
-          "a": "Basic include una community; il piano Grow (149 $/mese con fatturazione annuale) ne consente tre. Se la community è il cuore del tuo prodotto, confrontalo con Kajabi, che le costruisce intorno più strumenti di marketing."
+          "a": "Basic include una community; il piano Grow (149 $/mese con fatturazione annuale) ne consente tre. Se la community è il cuore del tuo prodotto, confrontalo con Systeme.io, che le costruisce intorno più strumenti di marketing."
         }
       ]
     },
-    "kajabi": {
-      "metaTitle": "Recensione Kajabi 2026: il prezzo tutto in uno vale la pena?",
-      "metaDesc": "Recensione di Kajabi per il 2026: prezzi reali da 143 $/mese, come funzionano i limiti a contatti, cosa sostituisce il pacchetto all-in-one, pro e contro — e quando Kajabi vale il premium.",
-      "h1": "Recensione Kajabi (2026)",
-      "intro": "Kajabi è l'all-in-one premium: corsi, email marketing, funnel di vendita, sito, podcast e community in un unico abbonamento, con 0% di commissioni. Il prezzo lo riflette — i piani partono da 143 $/mese con fatturazione annuale — e i limiti funzionano diversamente: contano i contatti marketing, cioè tutta la tua lista email, non solo gli studenti paganti.",
-      "who": "Kajabi è adatto a creator affermati con pubblico e ricavi esistenti, che oggi pagano separatamente una piattaforma email, un funnel builder e l'hosting del sito. Se Kajabi sostituisce 100–200 $/mese di altri abbonamenti, il suo prezzo diventa molto più ragionevole — e gestire tutto in un unico posto ha un reale valore operativo.",
+    "systeme": {
+      "metaTitle": "Recensione Systeme.io 2026: il piano gratuito è davvero utilizzabile?",
+      "metaDesc": "Recensione di Systeme.io per il 2026: prezzi reali da 0 $/mese, come funzionano i limiti a contatti, 0% di commissioni su ogni piano, pro e contro — e quando Systeme.io batte Teachable e Thinkific.",
+      "h1": "Recensione Systeme.io (2026)",
+      "intro": "Systeme.io è il tutto-in-uno economico: corsi, funnel, email marketing e gestione affiliati in un unico abbonamento — con un piano gratuito che permette davvero di vendere, e 0% di commissioni su ogni livello, incluso Free. È la più recente delle tre piattaforme di questo confronto e, di gran lunga, la più economica.",
+      "who": "Systeme.io è adatto a chi parte da zero: nessun pubblico esistente, nessun budget per un abbonamento mensile e nessuna voglia di cedere una quota delle prime vendite alla piattaforma. È adatto anche a chi vuole funnel ed email marketing inclusi nel corso, invece di acquistarli separatamente.",
       "pros": [
-        "Vero tutto in uno: corsi, email, funnel, sito, community",
-        "0% di commissioni della piattaforma su tutti i piani",
-        "Automazione marketing forte rispetto alle piattaforme solo-corsi",
-        "Template e checkout curati con buona conversione di serie",
-        "Elaborazione leggermente più economica sui piani alti (2,8% Growth, 2,7% Pro)"
+        "Piano gratuito davvero utilizzabile: 2.000 contatti, 1 corso, 3 funnel, 0 $/mese per sempre",
+        "0% di commissioni della piattaforma su ogni piano, incluso Free",
+        "Funnel ed email marketing inclusi, non venduti a parte",
+        "Il piano Startup sblocca funnel illimitati a 14 $/mese con fatturazione annuale",
+        "Gestione del programma affiliati inclusa su ogni livello"
       ],
       "cons": [
-        "Ingresso costoso: 143 $/mese con fatturazione annuale, 179 $ mensile",
-        "I limiti contano i contatti — una lista da 3.000 supera già Basic",
-        "Eccessivo se devi solo ospitare e vendere un corso",
-        "Curva di apprendimento più ripida di Teachable o Thinkific"
+        "L'editor dei corsi è meno curato di quello di Teachable o Thinkific",
+        "Il piano gratuito si ferma a 1 corso e 2.000 contatti",
+        "Meno funzioni specifiche per i corsi (quiz, certificati, contenuti a rilascio graduale) rispetto alle piattaforme dedicate",
+        "Community più piccola e meno integrazioni rispetto ai concorrenti più affermati"
       ],
-      "verdict": "Giudicato solo come piattaforma per corsi, Kajabi perde il confronto sul prezzo — si vede nel nostro calcolatore. Giudicato come sostituto dell'intero stack di marketing, può vincere. La decisione ruota attorno a una domanda: quanto paghi oggi separatamente per email, funnel e hosting? Se la risposta è «oltre 100 $/mese», Kajabi merita una prova seria.",
+      "verdict": "Se la priorità è partire da 0 $ senza commissioni sulle transazioni, Systeme.io vince a mani basse — nessun'altra piattaforma di questo confronto permette di vendere prima di pagare qualcosa. Una volta superato il piano gratuito, Startup a 14 $/mese con fatturazione annuale resta molto più economico di Teachable o Thinkific a parità di funzioni. Il compromesso è un'esperienza di creazione corsi meno raffinata — usa il calcolatore qui sopra per capire se il risparmio compensa, nel tuo caso.",
       "faq": [
         {
-          "q": "Perché i limiti di Kajabi contano i contatti e non gli studenti?",
-          "a": "Perché Kajabi è anche la tua piattaforma di email marketing. Ogni iscritto alla lista è un «contatto»: Basic ne consente 2.500, Growth 25.000, Pro 100.000. Dimensiona il piano sulla tua lista email, non sugli acquirenti previsti."
+          "q": "Il piano gratuito di Systeme.io è davvero gratis per sempre?",
+          "a": "Sì — non è una prova a tempo. Il piano gratuito (2.000 contatti, 1 corso, 3 funnel) non ha scadenza e applica lo 0% di commissioni sulle transazioni, anche se prima o poi vorrai passare a un piano superiore per più corsi o contatti."
         },
         {
-          "q": "Kajabi applica commissioni di transazione?",
-          "a": "Kajabi non trattiene quote dei ricavi su nessun piano. L'elaborazione via Kajabi Payments è di circa 2,9% + 0,30 $ su Basic, scende al 2,8% su Growth e al 2,7% su Pro. Un processore esterno aggiunge lo 0,5–2% a seconda del piano."
+          "q": "Systeme.io trattiene una quota delle mie vendite?",
+          "a": "Nessuna commissione della piattaforma su nessun piano, Free incluso. Resta l'elaborazione carte standard (circa 2,9% + 0,30 $ a vendita) tramite Stripe o PayPal, come su ogni piattaforma di questo confronto."
         },
         {
-          "q": "C'è un modo più economico per provare Kajabi?",
-          "a": "Kajabi offre una prova gratuita di 14 giorni e in alcune regioni sta introducendo un livello Starter più economico. Controlla la pagina prezzi ufficiale — e calcola se sostituire gli altri strumenti cambia i conti."
+          "q": "Cosa succede quando raggiungo il limite di 2.000 contatti?",
+          "a": "Dovrai passare a Startup (14 $/mese con fatturazione annuale) per 5.000 contatti e funnel illimitati, oppure a Webinar (39 $/mese) per 10.000 contatti e webinar automatizzati."
         }
       ]
     }
@@ -249,7 +249,7 @@
       "Questo sito è un calcolatore gratuito che funziona nel browser. Tutti i calcoli avvengono localmente: i numeri che inserisci (dimensione del pubblico, conversione, prezzo del corso) non vengono mai inviati ai nostri server, memorizzati o condivisi.",
       "Non richiediamo registrazione e non raccogliamo nomi, indirizzi email o altre informazioni personali.",
       "Il nostro provider di hosting può registrare log tecnici standard (indirizzo IP, tipo di browser, pagine visitate) per motivi di sicurezza, come praticamente ogni sito web.",
-      "Questo sito contiene link di affiliazione a piattaforme di terze parti (Teachable, Thinkific, Kajabi). Se clicchi su uno di essi, il sito di destinazione può impostare cookie per attribuire la visita. I dati raccolti lì sono regolati dalle loro informative sulla privacy.",
+      "Questo sito contiene link di affiliazione a piattaforme di terze parti (Teachable, Thinkific, Systeme.io). Se clicchi su uno di essi, il sito di destinazione può impostare cookie per attribuire la visita. I dati raccolti lì sono regolati dalle loro informative sulla privacy.",
       "Se mai introdurremo strumenti di analisi, useremo soluzioni senza cookie e rispettose della privacy, aggiornando questa informativa.",
       "Domande su questa informativa? Contattaci tramite i riferimenti sul sito."
     ]
@@ -261,7 +261,7 @@
       "Utilizzando questo sito accetti i presenti termini.",
       "Il calcolatore e tutti i contenuti del sito sono forniti gratuitamente, «così come sono», a soli fini informativi ed educativi. Non costituiscono consulenza finanziaria, legale o aziendale.",
       "Le stime del calcolatore sono modelli semplificati basati sui prezzi e le commissioni pubblicati dalle piattaforme di terze parti al momento della verifica. Prezzi, commissioni, limiti effettivi e i tuoi risultati possono differire. Verifica sempre le condizioni correnti sul sito ufficiale di ogni piattaforma prima dell'acquisto.",
-      "Non siamo affiliati, approvati o sponsorizzati da Teachable, Thinkific o Kajabi. Tutti i marchi appartengono ai rispettivi proprietari.",
+      "Non siamo affiliati, approvati o sponsorizzati da Teachable, Thinkific o Systeme.io. Tutti i marchi appartengono ai rispettivi proprietari.",
       "Alcuni link su questo sito sono link di affiliazione: potremmo guadagnare una commissione se ti registri tramite essi, senza costi aggiuntivi per te.",
       "Non ci assumiamo alcuna responsabilità per decisioni prese sulla base delle informazioni o delle stime fornite da questo sito."
     ]

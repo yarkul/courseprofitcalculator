@@ -25,7 +25,7 @@ const PAGES = [
   { tpl: 'comparison.html', out: 'comparison/', id: 'comparison' },
   { tpl: 'review.html', out: 'teachable/', id: 'review', platform: 'teachable' },
   { tpl: 'review.html', out: 'thinkific/', id: 'review', platform: 'thinkific' },
-  { tpl: 'review.html', out: 'kajabi/', id: 'review', platform: 'kajabi' },
+  { tpl: 'review.html', out: 'systeme/', id: 'review', platform: 'systeme' },
   { tpl: 'legal.html', out: 'privacy/', id: 'privacy', section: 'privacy' },
   { tpl: 'legal.html', out: 'terms/', id: 'terms', section: 'terms' },
 ];
@@ -81,7 +81,7 @@ function navHtml(t, lang, activeOut) {
     { out: 'comparison/', label: t.common.nav.comparison },
     { out: 'teachable/', label: 'Teachable' },
     { out: 'thinkific/', label: 'Thinkific' },
-    { out: 'kajabi/', label: 'Kajabi' },
+    { out: 'systeme/', label: 'Systeme.io' },
   ];
   return items
     .map((i) => `<a href="${urlPath(lang, i.out)}"${i.out === activeOut ? ' class="active"' : ''}>${esc(i.label)}</a>`)
