@@ -5,6 +5,11 @@
   "description": "Online course profit calculator + platform comparison (Teachable / Thinkific / Systeme.io). Static multilingual site.",
   "scripts": {
     "build": "node build.js",
-    "serve": "node serve.js"
+    "serve": "node serve.js",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.112.0"
   }
 }
